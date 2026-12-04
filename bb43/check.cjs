@@ -9,6 +9,9 @@ const fn = ext => path.join(__dirname, stem + ext);
 const raw = fs.readFileSync(fn('.tm'));
 const cert = JSON.parse(fs.readFileSync(fn('.json'),'utf8'));
 assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),cert.sha256);
+if (stem === 'BO-43') {
+  assert.deepEqual(fs.readFileSync(path.join(__dirname, 'transitions.txt')), raw);
+}
 const table = raw.toString('ascii').trim().split(/\r?\n/).map((row,q)=>{
   const [id,...ops]=row.split(/\s+/); assert.equal(+id,q); assert.equal(ops.length,2);
   return ops.map(op=>{const m=/^([01])([LR])(H|\d+)$/.exec(op);assert(m);return [+m[1],m[2]==='R'?1:-1,m[3]==='H'?-1:+m[3]]})

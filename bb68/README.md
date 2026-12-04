@@ -6,6 +6,39 @@ $$
 
 The machine starts in state 0 on an all-zero, two-way infinite binary tape. Each transition writes one bit and moves one cell. $BB(s)$ counts the greatest halting time over machines with $s$ working states and a separate halt exit. For the ordinary short BM4 fundamental sequences, put $B_r=(0^r)(1^r)$ and $\Lambda=\lim(\mathrm{BMS})$, with $F_\Lambda(x)=F_{B_{x+1}}(x)$. We use $F_0(x)=x+1$, successor iteration $x+1$ times, and $F_\lambda(x)=F_{\lambda[x]}(x)$ at limits. [Binary transition table](BMS-68-x6.tm)
 
+## BMS bounds by state count
+
+Each row gives $BB(s)>F_\Lambda(x)$. The middle column is the largest input certified by a machine in this collection using at most $s$ states. Each link in the last column opens a complete table with exactly $s$ states, labelled by the input that table certifies. A dash marks an input inherited by adding unreachable states, which preserves the running time. For example, the 71-state machine gives the input 15 at 72 states as well.
+
+| Working states $s$ | Input $x$ | Transition tables at exactly $s$ states, by input |
+| ---: | ---: | --- |
+| 68 | $6$ | [6](BMS-68-x6.tm) |
+| 69 | $12$ | [5](variants/BMS-69-x5.tm) · [6](BMS-69-x6-basis-edge.tm) · [7](variants/BMS-69-x7.tm) · [9](variants/BMS-69-x9.tm) · [12](variants/BMS-69-x12.tm) |
+| 70 | $14$ | [5](variants/BMS-70-x5.tm) · [9](variants/BMS-70-x9.tm) · [10](variants/BMS-70-x10.tm) · [12](variants/BMS-70-x12.tm) · [13](variants/BMS-70-x13.tm) · [14](variants/BMS-70-x14.tm) |
+| 71 | $15$ | [14](variants/BMS-71-x14.tm) · [15](variants/BMS-71-x15.tm) |
+| 72 | $15$ | [13](variants/BMS-72-x13.tm) |
+| 73 | $15$ | [7](variants/BMS-73-x7.tm) · [15](variants/BMS-73-x15.tm) |
+| 74 | $15$ | [11](variants/BMS-74-x11.tm) · [15](variants/BMS-74-x15.tm) |
+| 75 | $15$ | [14](variants/BMS-75-x14.tm) |
+| 76 | $21$ | [5](variants/BMS-76-x5.tm) · [21](variants/BMS-76-x21.tm) |
+| 77 | $23$ | [5](variants/BMS-77-x5.tm) · [23](variants/BMS-77-x23.tm) |
+| 78 | $23$ | [9](variants/BMS-78-x9.tm) |
+| 79 | $230$ | [14](variants/BMS-79-x14.tm) · [230](variants/BMS-79-x230.tm) |
+| 80 | $230$ | — |
+| 81 | $3100$ | [254](variants/BMS-81-x254.tm) · [3100](variants/BMS-81-x3100.tm) |
+| 82 | $3100$ | — |
+| 83 | $46000$ | [46000](variants/BMS-83-x46000.tm) |
+| 84 | $46000$ | [254](variants/BMS-84-x254.tm) · [46000](variants/BMS-84-x46000.tm) |
+| 85 | $10^{15}$ | [1e15](variants/BMS-85-x1e15.tm) |
+| 86 | $10^{15}$ | — |
+| 87 | $10^{600}$ | [1e600](variants/BMS-87-x1e600.tm) |
+
+The 69-state table for $x=12$ and the 70-state table for $x=14$ reach an ancestor cover of $\Sigma(W(B_{x+1})Z^x)$ after 10 and 11 positive cuts, respectively. Their certificates give every column of the cover and the bit flips used to merge states. Some earlier tables also copy $v_0$. For a cut above row zero this retains one more low row of the second seam. At row zero it retains an empty separator slot. The same truncation and prefix argument applies. The 76-state table for input 5 uses a local simulation costing at most two old steps per new step. The forest bound $e_{F_{B_6}(5)}$ absorbs this factor. [Machine parameters and witnesses](variants/certificates.json)
+
+For the larger inputs, let $H$ be the seed height and $\Delta_{k,m}$ the $m$-column diagonal of height $k$. After one short cut the target covers $\Delta_{H-2,3}$. Trading a row for width replaces $(k,m)$ by $(k-1,2m-2)$ while preserving the lower bound on fixed-index deletions. Taking $t=\lceil\log_2(x+2)\rceil$ gives width $2+2^t\ge x+4$. If $H-2-t\ge x+2$, the diagonal covers the required forest. The 85- and 87-state printers take $(v,j)=(3,3)$ and $(4,5)$. The first pass supplies exponent $n=v^j+j+3$ to the second. The second writes $v^n+n+1$ ones and four counter units are spent in startup, giving seed height $H=v^n+n-3$. For 87 states this is $4^{1032}+1029$. At $x=10^{600}$, 1,994 row trades suffice. [Row-for-width proof (Chinese)](lemmas/counting.zh-CN.md)
+
+From this directory, run `python -B variants/verify.py` to check the 32 additional tables. It checks the named transitions, the finite column maps or row-trade inequalities, and the state encodings where used. The two tables for input 6 are covered by `python -B verify.py`. [Family verifier](variants/verify.py)
+
 ## The tape rule
 
 Number the slots in column $j$ by $Kj+r$, with $K=18$ and rows numbered from zero. Only the lowest $H=9$ slots can have parents. A slot in column $j$ with parent in column $p$ stores the span $d=K(j-p)$. Its tape field consists of $d+5$ ones. An empty slot uses three ones. The fields run from newest to oldest and are separated by single zeros. The oldest empty slots of the original root are supplied as needed.

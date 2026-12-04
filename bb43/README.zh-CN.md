@@ -1,5 +1,7 @@
 # 43 态二色图灵机的 BO 下界 · [English](README.md)
 
+[完整转移表（纯文本，43 行）](transitions.txt)
+
 $$
 \boxed{BB(43)>F_{\mathrm{BO}}(8).}
 $$

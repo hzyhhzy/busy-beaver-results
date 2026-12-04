@@ -1,5 +1,7 @@
 # A 43-state machine exceeding the BO bound · [中文版](README.zh-CN.md)
 
+[Complete transition table (plain text, 43 rows)](transitions.txt)
+
 $$
 BB(43)\ \ge\ \mathrm{time}(M)\ >\ F_{\mathrm{BO}}(8).
 $$

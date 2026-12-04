@@ -49,4 +49,37 @@ $$
 标准 BMS 良基性可作为已有结果使用，见
 [BMS 良序定理](https://arxiv.org/abs/2307.04606)。
 
+## 一行换成近两倍的对角链宽度
+
+写
+
+$$
+D_{k,m}=(0^k)(1^k)\cdots((m-1)^k),\qquad k\ge1,m\ge2.
+$$
+
+这是标准矩阵 $B_{k+1}[m-1]$。若 $k\ge2,m\ge3$，从 $D_{k,m}$
+开始，对末列作 $m-2$ 次“取 $[1]$ 后截回宽度 $m$”的操作。
+前缀保持不变，末列依次变为
+
+$$
+((m-1)^{k-1},m-2),\ldots,((m-1)^{k-1},1).
+$$
+
+此时最高行的直接父是首列。再取一次 $[1]$，得到宽度 $2m-2$
+的矩阵，其前 $k-1$ 行恰好都是
+
+$$
+0,1,\ldots,2m-3.
+$$
+
+它以逐列恒等映射覆盖 $D_{k-1,2m-2}$。全部实际步骤的指标为 0 或 1，
+故由固定轨道补足及 (1)，
+
+$$
+\boxed{s_{D_{k,m}}(1)\ge s_{D_{k-1,2m-2}}(1).}
+\tag{3}
+$$
+
+总步数也有相同方向的不等式。
+
 [Atlas 原文](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/laver_table_lower_bounds/proofs/output/iblp-laver-bms-20261013/ancestor-cover-growth.zh-CN.md)。

@@ -1,0 +1,2864 @@
+{
+  "description": "Balanced tuples and application-spine height; only Rec_R, embeddings, constructors",
+  "checks": [
+    {
+      "k": 1,
+      "R": 2,
+      "ell": 1,
+      "binaryHeight": 43,
+      "spineHeight": 15,
+      "spineBound": 16,
+      "paddedParameter": 27,
+      "maxRank": 3,
+      "expandedSize": "1007",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 6,
+          "bound": 6
+        },
+        {
+          "name": "S",
+          "actual": 10,
+          "bound": 10
+        },
+        {
+          "name": "C",
+          "actual": 12,
+          "bound": 13
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 4,
+          "bound": 5
+        },
+        {
+          "name": "P1",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Q0",
+          "actual": 9,
+          "bound": 12
+        },
+        {
+          "name": "Q1",
+          "actual": 11,
+          "bound": 12
+        }
+      ],
+      "onlyRecursorClass": 2
+    },
+    {
+      "k": 2,
+      "R": 3,
+      "ell": 2,
+      "binaryHeight": 49,
+      "spineHeight": 17,
+      "spineBound": 18,
+      "paddedParameter": 28,
+      "maxRank": 3,
+      "expandedSize": "2917",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "S",
+          "actual": 12,
+          "bound": 12
+        },
+        {
+          "name": "C",
+          "actual": 14,
+          "bound": 15
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 5,
+          "bound": 6
+        },
+        {
+          "name": "P1",
+          "actual": 5,
+          "bound": 6
+        },
+        {
+          "name": "P2",
+          "actual": 6,
+          "bound": 6
+        },
+        {
+          "name": "Q0",
+          "actual": 11,
+          "bound": 14
+        },
+        {
+          "name": "Q1",
+          "actual": 13,
+          "bound": 14
+        },
+        {
+          "name": "Q2",
+          "actual": 13,
+          "bound": 14
+        }
+      ],
+      "onlyRecursorClass": 3
+    },
+    {
+      "k": 3,
+      "R": 4,
+      "ell": 2,
+      "binaryHeight": 52,
+      "spineHeight": 18,
+      "spineBound": 18,
+      "paddedParameter": 29,
+      "maxRank": 3,
+      "expandedSize": "4979",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "S",
+          "actual": 12,
+          "bound": 12
+        },
+        {
+          "name": "C",
+          "actual": 15,
+          "bound": 15
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 5,
+          "bound": 6
+        },
+        {
+          "name": "P1",
+          "actual": 5,
+          "bound": 6
+        },
+        {
+          "name": "P2",
+          "actual": 6,
+          "bound": 6
+        },
+        {
+          "name": "P3",
+          "actual": 6,
+          "bound": 6
+        },
+        {
+          "name": "Q0",
+          "actual": 11,
+          "bound": 14
+        },
+        {
+          "name": "Q1",
+          "actual": 13,
+          "bound": 14
+        },
+        {
+          "name": "Q2",
+          "actual": 13,
+          "bound": 14
+        },
+        {
+          "name": "Q3",
+          "actual": 14,
+          "bound": 14
+        }
+      ],
+      "onlyRecursorClass": 4
+    },
+    {
+      "k": 4,
+      "R": 5,
+      "ell": 3,
+      "binaryHeight": 59,
+      "spineHeight": 19,
+      "spineBound": 20,
+      "paddedParameter": 30,
+      "maxRank": 3,
+      "expandedSize": "10914",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "S",
+          "actual": 14,
+          "bound": 14
+        },
+        {
+          "name": "C",
+          "actual": 16,
+          "bound": 17
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P1",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P2",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P3",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "Q0",
+          "actual": 13,
+          "bound": 16
+        },
+        {
+          "name": "Q1",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q2",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q3",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q4",
+          "actual": 15,
+          "bound": 16
+        }
+      ],
+      "onlyRecursorClass": 5
+    },
+    {
+      "k": 5,
+      "R": 6,
+      "ell": 3,
+      "binaryHeight": 62,
+      "spineHeight": 20,
+      "spineBound": 20,
+      "paddedParameter": 31,
+      "maxRank": 3,
+      "expandedSize": "15969",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "S",
+          "actual": 14,
+          "bound": 14
+        },
+        {
+          "name": "C",
+          "actual": 17,
+          "bound": 17
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P1",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P2",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P3",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "P5",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "Q0",
+          "actual": 13,
+          "bound": 16
+        },
+        {
+          "name": "Q1",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q2",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q3",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q4",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q5",
+          "actual": 16,
+          "bound": 16
+        }
+      ],
+      "onlyRecursorClass": 6
+    },
+    {
+      "k": 7,
+      "R": 8,
+      "ell": 3,
+      "binaryHeight": 69,
+      "spineHeight": 20,
+      "spineBound": 20,
+      "paddedParameter": 33,
+      "maxRank": 3,
+      "expandedSize": "30586",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "S",
+          "actual": 14,
+          "bound": 14
+        },
+        {
+          "name": "C",
+          "actual": 17,
+          "bound": 17
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P1",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P2",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P3",
+          "actual": 6,
+          "bound": 7
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "P5",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "P6",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "P7",
+          "actual": 7,
+          "bound": 7
+        },
+        {
+          "name": "Q0",
+          "actual": 13,
+          "bound": 16
+        },
+        {
+          "name": "Q1",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q2",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q3",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q4",
+          "actual": 15,
+          "bound": 16
+        },
+        {
+          "name": "Q5",
+          "actual": 16,
+          "bound": 16
+        },
+        {
+          "name": "Q6",
+          "actual": 16,
+          "bound": 16
+        },
+        {
+          "name": "Q7",
+          "actual": 16,
+          "bound": 16
+        }
+      ],
+      "onlyRecursorClass": 8
+    },
+    {
+      "k": 8,
+      "R": 9,
+      "ell": 4,
+      "binaryHeight": 77,
+      "spineHeight": 21,
+      "spineBound": 22,
+      "paddedParameter": 34,
+      "maxRank": 3,
+      "expandedSize": "53393",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "S",
+          "actual": 16,
+          "bound": 16
+        },
+        {
+          "name": "C",
+          "actual": 18,
+          "bound": 19
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P1",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P2",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P3",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P5",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P6",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P7",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "Q0",
+          "actual": 15,
+          "bound": 18
+        },
+        {
+          "name": "Q1",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q2",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q3",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q4",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q5",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q6",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q7",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q8",
+          "actual": 17,
+          "bound": 18
+        }
+      ],
+      "onlyRecursorClass": 9
+    },
+    {
+      "k": 12,
+      "R": 13,
+      "ell": 4,
+      "binaryHeight": 92,
+      "spineHeight": 22,
+      "spineBound": 22,
+      "paddedParameter": 38,
+      "maxRank": 3,
+      "expandedSize": "129683",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "S",
+          "actual": 16,
+          "bound": 16
+        },
+        {
+          "name": "C",
+          "actual": 19,
+          "bound": 19
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P1",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P2",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P3",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P5",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P6",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P7",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P9",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P10",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P11",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P12",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "Q0",
+          "actual": 15,
+          "bound": 18
+        },
+        {
+          "name": "Q1",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q2",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q3",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q4",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q5",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q6",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q7",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q8",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q9",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q10",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q11",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q12",
+          "actual": 18,
+          "bound": 18
+        }
+      ],
+      "onlyRecursorClass": 13
+    },
+    {
+      "k": 15,
+      "R": 16,
+      "ell": 4,
+      "binaryHeight": 102,
+      "spineHeight": 22,
+      "spineBound": 22,
+      "paddedParameter": 41,
+      "maxRank": 3,
+      "expandedSize": "220731",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "S",
+          "actual": 16,
+          "bound": 16
+        },
+        {
+          "name": "C",
+          "actual": 19,
+          "bound": 19
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P1",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P2",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P3",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P4",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P5",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P6",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P7",
+          "actual": 7,
+          "bound": 8
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P9",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P10",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P11",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P12",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P13",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P14",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "P15",
+          "actual": 8,
+          "bound": 8
+        },
+        {
+          "name": "Q0",
+          "actual": 15,
+          "bound": 18
+        },
+        {
+          "name": "Q1",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q2",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q3",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q4",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q5",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q6",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q7",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q8",
+          "actual": 17,
+          "bound": 18
+        },
+        {
+          "name": "Q9",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q10",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q11",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q12",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q13",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q14",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "Q15",
+          "actual": 18,
+          "bound": 18
+        }
+      ],
+      "onlyRecursorClass": 16
+    },
+    {
+      "k": 16,
+      "R": 17,
+      "ell": 5,
+      "binaryHeight": 111,
+      "spineHeight": 23,
+      "spineBound": 24,
+      "paddedParameter": 42,
+      "maxRank": 3,
+      "expandedSize": "327340",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 10,
+          "bound": 10
+        },
+        {
+          "name": "S",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "C",
+          "actual": 20,
+          "bound": 21
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P1",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P2",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P3",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P4",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P5",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P6",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P7",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P9",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P10",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P11",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P12",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P13",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P14",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P15",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P16",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "Q0",
+          "actual": 17,
+          "bound": 20
+        },
+        {
+          "name": "Q1",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q2",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q3",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q4",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q5",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q6",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q7",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q8",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q9",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q10",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q11",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q12",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q13",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q14",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q15",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q16",
+          "actual": 19,
+          "bound": 20
+        }
+      ],
+      "onlyRecursorClass": 17
+    },
+    {
+      "k": 20,
+      "R": 21,
+      "ell": 5,
+      "binaryHeight": 126,
+      "spineHeight": 24,
+      "spineBound": 24,
+      "paddedParameter": 46,
+      "maxRank": 3,
+      "expandedSize": "564724",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 10,
+          "bound": 10
+        },
+        {
+          "name": "S",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "C",
+          "actual": 21,
+          "bound": 21
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P1",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P2",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P3",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P4",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P5",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P6",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P7",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P9",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P10",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P11",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P12",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P13",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P14",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P15",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P16",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P17",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P18",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P19",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P20",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "Q0",
+          "actual": 17,
+          "bound": 20
+        },
+        {
+          "name": "Q1",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q2",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q3",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q4",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q5",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q6",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q7",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q8",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q9",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q10",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q11",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q12",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q13",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q14",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q15",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q16",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q17",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q18",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q19",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q20",
+          "actual": 20,
+          "bound": 20
+        }
+      ],
+      "onlyRecursorClass": 21
+    },
+    {
+      "k": 31,
+      "R": 32,
+      "ell": 5,
+      "binaryHeight": 167,
+      "spineHeight": 24,
+      "spineBound": 24,
+      "paddedParameter": 57,
+      "maxRank": 3,
+      "expandedSize": "1758864",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 10,
+          "bound": 10
+        },
+        {
+          "name": "S",
+          "actual": 18,
+          "bound": 18
+        },
+        {
+          "name": "C",
+          "actual": 21,
+          "bound": 21
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P1",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P2",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P3",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P4",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P5",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P6",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P7",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P8",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P9",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P10",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P11",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P12",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P13",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P14",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P15",
+          "actual": 8,
+          "bound": 9
+        },
+        {
+          "name": "P16",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P17",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P18",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P19",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P20",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P21",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P22",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P23",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P24",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P25",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P26",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P27",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P28",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P29",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P30",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "P31",
+          "actual": 9,
+          "bound": 9
+        },
+        {
+          "name": "Q0",
+          "actual": 17,
+          "bound": 20
+        },
+        {
+          "name": "Q1",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q2",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q3",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q4",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q5",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q6",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q7",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q8",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q9",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q10",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q11",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q12",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q13",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q14",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q15",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q16",
+          "actual": 19,
+          "bound": 20
+        },
+        {
+          "name": "Q17",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q18",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q19",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q20",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q21",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q22",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q23",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q24",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q25",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q26",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q27",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q28",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q29",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q30",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "Q31",
+          "actual": 20,
+          "bound": 20
+        }
+      ],
+      "onlyRecursorClass": 32
+    },
+    {
+      "k": 32,
+      "R": 33,
+      "ell": 6,
+      "binaryHeight": 177,
+      "spineHeight": 25,
+      "spineBound": 26,
+      "paddedParameter": 58,
+      "maxRank": 3,
+      "expandedSize": "2346831",
+      "macroChecks": [
+        {
+          "name": "Cons",
+          "actual": 5,
+          "bound": 5
+        },
+        {
+          "name": "Head",
+          "actual": 2,
+          "bound": 2
+        },
+        {
+          "name": "Tail",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "Z",
+          "actual": 11,
+          "bound": 11
+        },
+        {
+          "name": "S",
+          "actual": 20,
+          "bound": 20
+        },
+        {
+          "name": "C",
+          "actual": 22,
+          "bound": 23
+        },
+        {
+          "name": "hardy",
+          "actual": 3,
+          "bound": 3
+        },
+        {
+          "name": "P0",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P1",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P2",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P3",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P4",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P5",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P6",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P7",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P8",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P9",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P10",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P11",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P12",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P13",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P14",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P15",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P16",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P17",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P18",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P19",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P20",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P21",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P22",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P23",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P24",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P25",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P26",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P27",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P28",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P29",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P30",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P31",
+          "actual": 9,
+          "bound": 10
+        },
+        {
+          "name": "P32",
+          "actual": 10,
+          "bound": 10
+        },
+        {
+          "name": "Q0",
+          "actual": 19,
+          "bound": 22
+        },
+        {
+          "name": "Q1",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q2",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q3",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q4",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q5",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q6",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q7",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q8",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q9",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q10",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q11",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q12",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q13",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q14",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q15",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q16",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q17",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q18",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q19",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q20",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q21",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q22",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q23",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q24",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q25",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q26",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q27",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q28",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q29",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q30",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q31",
+          "actual": 21,
+          "bound": 22
+        },
+        {
+          "name": "Q32",
+          "actual": 21,
+          "bound": 22
+        }
+      ],
+      "onlyRecursorClass": 33
+    }
+  ],
+  "projectionChecks": [
+    {
+      "k": 1,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 1,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 2,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 2,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 2,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 3,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 3,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 3,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 3,
+      "i": 3,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 4,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 4,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 4,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 4,
+      "i": 3,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 4,
+      "i": 4,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "k": 5,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 5,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 5,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 5,
+      "i": 3,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 5,
+      "i": 4,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "k": 5,
+      "i": 5,
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "k": 7,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 7,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 7,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 7,
+      "i": 3,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 7,
+      "i": 4,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "k": 7,
+      "i": 5,
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "k": 7,
+      "i": 6,
+      "actual": 7,
+      "expected": 7
+    },
+    {
+      "k": 7,
+      "i": 7,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "k": 8,
+      "i": 0,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "k": 8,
+      "i": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 8,
+      "i": 2,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "k": 8,
+      "i": 3,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 8,
+      "i": 4,
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "k": 8,
+      "i": 5,
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "k": 8,
+      "i": 6,
+      "actual": 7,
+      "expected": 7
+    },
+    {
+      "k": 8,
+      "i": 7,
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "k": 8,
+      "i": 8,
+      "actual": 9,
+      "expected": 9
+    }
+  ],
+  "semanticChecks": [
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    }
+  ],
+  "collapseChecks": [
+    {
+      "k": 1,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 3,
+      "observationDepth": 2
+    }
+  ],
+  "comparedNodes": 255,
+  "evaluationSteps": 56870,
+  "termDagNodes": 126115,
+  "typeDagNodes": 11032
+}

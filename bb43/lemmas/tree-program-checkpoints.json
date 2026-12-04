@@ -1,0 +1,377 @@
+{
+  "description": "Only the highest-class primitive recursor, structural embeddings, and constructors",
+  "checks": [
+    {
+      "k": 1,
+      "R": 2,
+      "height": 45,
+      "maxRank": 3,
+      "expandedSize": "1671",
+      "onlyRecursorClass": 2
+    },
+    {
+      "k": 2,
+      "R": 3,
+      "height": 50,
+      "maxRank": 3,
+      "expandedSize": "3597",
+      "onlyRecursorClass": 3
+    },
+    {
+      "k": 3,
+      "R": 4,
+      "height": 55,
+      "maxRank": 3,
+      "expandedSize": "6583",
+      "onlyRecursorClass": 4
+    },
+    {
+      "k": 4,
+      "R": 5,
+      "height": 60,
+      "maxRank": 3,
+      "expandedSize": "10845",
+      "onlyRecursorClass": 5
+    },
+    {
+      "k": 5,
+      "R": 6,
+      "height": 65,
+      "maxRank": 3,
+      "expandedSize": "16599",
+      "onlyRecursorClass": 6
+    },
+    {
+      "k": 8,
+      "R": 9,
+      "height": 80,
+      "maxRank": 3,
+      "expandedSize": "44973",
+      "onlyRecursorClass": 9
+    },
+    {
+      "k": 12,
+      "R": 13,
+      "height": 100,
+      "maxRank": 3,
+      "expandedSize": "116797",
+      "onlyRecursorClass": 13
+    },
+    {
+      "k": 20,
+      "R": 21,
+      "height": 140,
+      "maxRank": 3,
+      "expandedSize": "428829",
+      "onlyRecursorClass": 21
+    }
+  ],
+  "semanticChecks": [
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 1,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 1,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 2,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 2,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 1,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "k": 3,
+      "finiteInput": 0,
+      "n": 2,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 0,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 1,
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "k": 3,
+      "finiteInput": 1,
+      "n": 2,
+      "actual": 16,
+      "expected": 16
+    }
+  ],
+  "collapseChecks": [
+    {
+      "k": 1,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 1,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 0,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 1,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 2,
+      "inputOmega": 2,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 0,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 1,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 2,
+      "collapseHead": 3,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 0,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 1,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 2,
+      "observationDepth": 2
+    },
+    {
+      "k": 3,
+      "inputOmega": 3,
+      "collapseHead": 3,
+      "observationDepth": 2
+    }
+  ],
+  "comparedNodes": 255,
+  "evaluationSteps": 61386,
+  "termDagNodes": 31170,
+  "typeDagNodes": 3273
+}

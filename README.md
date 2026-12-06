@@ -4,6 +4,9 @@
 | --- | --- | --- |
 | $BB(68)>F_{\lim(\mathrm{BMS})}(6)$ | [68-state table](bb68/BMS-68-x6.tm) | [BMS machine](bb68/README.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43-state table](bb43/transitions.txt) | [BO machine](bb43/README.md) |
+| $BB(30)>F_{\varphi_4(0)}(5)$ | [30-state table](bb24-27-30/lprss-30.tm) | [LPrSS machine](bb24-27-30/README.md) |
+| $BB(27)>F_{\varphi_3(0)}(5)$ | [27-state table](bb24-27-30/lprss-27.tm) | [LPrSS machine](bb24-27-30/README.md) |
+| $BB(24)>F_{\zeta_0}(5)$ | [24-state table](bb24-27-30/lprss-24.bbchallenge.txt) | [LPrSS machine](bb24-27-30/README.md) |
 | $BB(21)>F_{\varepsilon_0}(F_{\omega^2}(100))$ | [21-state table](bb21/relay-21.bbchallenge.txt) | [Forest machine with one restart](bb21/README.md) |
 | $BB(20)>F_{\omega^{\omega^{\omega^2+1}+1}}(100)$ | [20-state table](bb20/root-20.bbchallenge.txt) | [Forest machine](bb20/README.md) |
 | Under I3, $BB(25)>q(6,3)$ | [25-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Row 6 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.md) |

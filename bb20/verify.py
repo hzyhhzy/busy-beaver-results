@@ -8,7 +8,7 @@ if not __debug__:
 # Physical codes for the unprocessed part. Throughout a scan these SAME
 # 2-bit words have a different interpretation on the processed side.
 CODE = {"O": "01", "C": "11", "X": "10", "Z": "00"}
-ENTER = dict(S=12, P=13, B=11, R=3, K=5, A=0, F=19, T=4)
+ENTER = dict(S=12, P=13, B=11, R=3, K=5, A=17, F=19, T=4)
 # Pair actions on physical words 00,01,10,11 in that order.
 MACRO = {
     "S": "L 0RK 2RP 2RP 2LS",
@@ -92,10 +92,10 @@ def local():
 
 def seed():
     q,i,ones=0,0,set()
-    for _ in range(209):
+    for _ in range(232):
         q,i=bit(ones,q,i)
-    assert (q,i,ones)==(ENTER["S"],3,tape("OXOXXCXZXX",-10))
-    assert ones=={-9,-8,-5,-4,-2,0,1,2,6,8}
+    assert (q,i,ones)==(ENTER["S"],2,tape("OXOXXCXZXX",-11))
+    assert ones=={-10,-9,-6,-5,-3,-1,0,1,5,7}
     return q,i,ones
 
 def letters(a):
@@ -232,16 +232,20 @@ def upper_checkpoint(a, h, total, alpha, beta):
     assert f2(f2(2)) == 402653183 > 10**6
     print("Upper bound checkpoint, suffix depth and coefficient norms OK")
 
-def bridge():
+def after_200():
     a,H=[0,1,2,3,4,4,5],9
     q,i,ones=seed()
-    total=209
+    total=232
     for r in range(200):
         assert len(a)<=100 and H<=200
-        q,i,cost,a,H=round_bits(ones,q,i,-10,a,H)
+        q,i,cost,a,H=round_bits(ones,q,i,-11,a,H)
         if r==0:assert (a,H)==([0,1,2,3,4,4,4],10)
         total+=cost
-    assert (total,H,len(a))==(186445,178,89)
+    assert (total,H,len(a))==(200014,178,89)
+    return total,H,a,q,i,ones
+
+def bridge():
+    total,H,a,_,_,_=after_200()
     roots=[j for j,d in enumerate(a)if d==0]
     assert roots[:6]==[0,8,16,22,28,32]
     pref="01234432"+"01234332"+"012332"+"012322"+"0123"
@@ -255,7 +259,7 @@ def bridge():
     assert normal_values(a[:6]) == [(((two,),),)]
     assert normal_values(a[:5]) == [(((one,),),)]
     upper_checkpoint(a, H, total, alpha, beta)
-    print(f"209-step seed, 200 rounds, {total} steps in total, H={H}, {len(a)} vertices")
+    print(f"232-step seed, 200 rounds, {total} steps in total, H={H}, {len(a)} vertices")
     # The main theorem uses only two four-vertex trees and the first root.
     assert normal_values(a[:8]) == [alpha]
     assert a[22:26] == a[16:20] == [0, 1, 2, 3]
@@ -293,3 +297,5 @@ if __name__=="__main__":
     local()
     small()
     bridge()
+    import verify_runtime
+    verify_runtime.count_checks(*verify_runtime.checkpairs())

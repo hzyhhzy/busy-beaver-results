@@ -8,6 +8,12 @@
 | $BB(27)>F_{\varphi_3(0)}(5)$ | [27 态表](bb24-27-30/lprss-27.tm) | [LPrSS 图灵机](bb24-27-30/README.zh-CN.md) |
 | $BB(24)>F_{\zeta_0}(5)$ | [24 态表](bb24-27-30/lprss-24.bbchallenge.txt) | [LPrSS 图灵机](bb24-27-30/README.zh-CN.md) |
 | $BB(21)>F_{\varepsilon_0}(F_{\omega^2}(100))$ | [21 态表](bb21/relay-21.bbchallenge.txt) | [重启一次的森林图灵机](bb21/README.zh-CN.md) |
-| $BB(20)>F_{\omega^{\omega^{\omega^2+1}+1}}(100)$ | [20 态表](bb20/root-20.bbchallenge.txt) | [森林图灵机](bb20/README.zh-CN.md) |
+| $BB(20)>F_\alpha(F_\beta(F_\gamma(100)))$ | [20 态表](bb20/root-20.bbchallenge.txt) | [森林图灵机](bb20/README.zh-CN.md) · [加强下界](bb20/bounds.zh-CN.md) · [比 Champions 第 12390 版多运行约 12.82%](bb20/runtime.zh-CN.md) |
 | 在 I3 下，$BB(25)>q(6,3)$ | [25 态表](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Laver 表第 6 行](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.zh-CN.md) |
 | 在 I3 下，$BB(26)>q(17,5)$ | [26 态表](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Laver 表第 17 行](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.zh-CN.md) |
+
+$BB(20)$ 一行的三个下标取自第 200 轮的前三棵树。仓库原版、Champions 第 12390 版和本仓库新版均满足这条下界。
+
+$$
+ \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
+$$

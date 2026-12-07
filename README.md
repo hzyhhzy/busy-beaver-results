@@ -8,6 +8,12 @@
 | $BB(27)>F_{\varphi_3(0)}(5)$ | [27-state table](bb24-27-30/lprss-27.tm) | [LPrSS machine](bb24-27-30/README.md) |
 | $BB(24)>F_{\zeta_0}(5)$ | [24-state table](bb24-27-30/lprss-24.bbchallenge.txt) | [LPrSS machine](bb24-27-30/README.md) |
 | $BB(21)>F_{\varepsilon_0}(F_{\omega^2}(100))$ | [21-state table](bb21/relay-21.bbchallenge.txt) | [Forest machine with one restart](bb21/README.md) |
-| $BB(20)>F_{\omega^{\omega^{\omega^2+1}+1}}(100)$ | [20-state table](bb20/root-20.bbchallenge.txt) | [Forest machine](bb20/README.md) |
+| $BB(20)>F_\alpha(F_\beta(F_\gamma(100)))$ | [20-state table](bb20/root-20.bbchallenge.txt) | [Forest machine](bb20/README.md) · [Sharper bound](bb20/bounds.zh-CN.md) · [About 12.82% more steps than Champions revision 12390](bb20/runtime.md) |
 | Under I3, $BB(25)>q(6,3)$ | [25-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Row 6 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.md) |
 | Under I3, $BB(26)>q(17,5)$ | [26-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Row 17 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.md) |
+
+The three indices in the $BB(20)$ row come from the first three trees at round 200. This bound holds for the original repository machine, Champions revision 12390 and the current machine.
+
+$$
+ \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
+$$

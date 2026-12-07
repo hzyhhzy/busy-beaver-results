@@ -1,0 +1,72 @@
+edit2.log
+tests 1230 actions 39 mask 824633720831
+5655828 tables including baseline, 8352 passed all cases, 175392 attempted starts, 5 hits over 5 tables. stopped=0
+
+check0.log
+tests 1230 actions 39 mask 824633720831
+0 complete 1 visits 115563588 viable 18
+visited 115563588 witnesses 18 stopped 0 by change count 0 0 0 18 0
+
+check1.log
+tests 1230 actions 39 mask 824633720831
+1 complete 1 visits 107102184 viable 3
+2 complete 1 visits 207366936 viable 5
+visited 207366936 witnesses 5 stopped 0 by change count 0 0 0 5 0
+
+check3.log
+tests 1230 actions 39 mask 824633720831
+3 complete 1 visits 113316840 viable 1
+4 complete 1 visits 218212932 viable 2
+5 complete 1 visits 341821032 viable 4
+6 complete 1 visits 435588216 viable 6
+visited 435588216 witnesses 6 stopped 0 by change count 0 0 0 6 0
+
+check7.log
+tests 1230 actions 39 mask 824633720831
+7 complete 1 visits 80059140 viable 1
+8 complete 1 visits 150566640 viable 4
+9 complete 1 visits 199755948 viable 5
+10 complete 1 visits 260756496 viable 7
+11 complete 1 visits 319382280 viable 9
+12 complete 1 visits 371567952 viable 12
+13 complete 1 visits 410425680 viable 13
+visited 410425680 witnesses 13 stopped 0 by change count 0 0 0 13 0
+
+check14.log
+tests 1230 actions 39 mask 824633720831
+14 complete 1 visits 73106124 viable 130
+15 complete 1 visits 117794208 viable 131
+16 complete 1 visits 149606100 viable 133
+17 complete 1 visits 180631668 viable 133
+18 complete 1 visits 204487248 viable 135
+19 complete 1 visits 246119832 viable 136
+20 complete 1 visits 281312388 viable 137
+21 complete 1 visits 317214576 viable 140
+22 complete 1 visits 334466076 viable 143
+visited 334466076 witnesses 143 stopped 0 by change count 0 1 10 132 0
+
+check23.log
+tests 1230 actions 39 mask 824633720831
+23 complete 1 visits 17579352 viable 3
+24 complete 1 visits 33211080 viable 261
+25 complete 1 visits 48589548 viable 280
+26 complete 1 visits 58490964 viable 292
+27 complete 1 visits 66752700 viable 295
+28 complete 1 visits 71182356 viable 297
+29 complete 1 visits 76174812 viable 298
+30 complete 1 visits 78921864 viable 324
+31 complete 1 visits 81398856 viable 329
+32 complete 1 visits 84989520 viable 362
+33 complete 1 visits 86485812 viable 381
+34 complete 1 visits 87316572 viable 446
+35 complete 1 visits 88038888 viable 449
+36 complete 1 visits 88315584 viable 451
+37 complete 1 visits 88379424 viable 462
+38 complete 1 visits 88416048 viable 552
+39 complete 1 visits 88425036 viable 602
+40 complete 1 visits 88425120 viable 602
+41 complete 1 visits 88425204 viable 602
+visited 88425204 witnesses 602 stopped 0 by change count 0 4 55 543 0
+
+edit3.log
+787 partials, 83863 tables, 1761123 attempted starts, 6 hits over 6 tables. stopped=0

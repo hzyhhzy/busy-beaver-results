@@ -12,7 +12,9 @@ Each row gives $BB(s)>F_\Lambda(x)$. The middle column is the largest input cert
 
 | Working states $s$ | Input $x$ | Transition tables at exactly $s$ states, by input |
 | ---: | ---: | --- |
-| 68 | $6$ | [6](BMS-68-x6.tm) |
+| 66 | $7$ | [7](../bb66/BMS-66-x7.tm) |
+| 67 | $7$ | — |
+| 68 | $7$ | [6](BMS-68-x6.tm) |
 | 69 | $12$ | [5](variants/BMS-69-x5.tm) · [6](BMS-69-x6-basis-edge.tm) · [7](variants/BMS-69-x7.tm) · [9](variants/BMS-69-x9.tm) · [12](variants/BMS-69-x12.tm) |
 | 70 | $14$ | [5](variants/BMS-70-x5.tm) · [9](variants/BMS-70-x9.tm) · [10](variants/BMS-70-x10.tm) · [12](variants/BMS-70-x12.tm) · [13](variants/BMS-70-x13.tm) · [14](variants/BMS-70-x14.tm) |
 | 71 | $15$ | [14](variants/BMS-71-x14.tm) · [15](variants/BMS-71-x15.tm) |

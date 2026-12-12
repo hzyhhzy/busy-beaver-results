@@ -1,0 +1,1 @@
+for(a={},n=i=d=j=98n;i;)j--?a[++i]=(x=a[i-d]??=j<49&&d)>d-j+48n?x+d:x:j=d=a[i--],++n

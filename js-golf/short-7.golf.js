@@ -1,0 +1,1 @@
+for(a={},i=n=8n,j=d=19n;i;)--j?a[++i]=(x=a[i-d]??=i<d||d)>d-j+8n?x+d:x:j=d=a[i--],++n

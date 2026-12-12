@@ -18,3 +18,7 @@ The three indices in the $BB(20)$ row come from the first three trees at round 2
 $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
+
+## JavaScript code golf
+
+The [82-byte script](js-golf/bms-7.golf.js) returns an integer greater than $F_{\lim(\mathrm{BMS})}(7)$, and the [87-byte script](js-golf/bms-100.golf.js) exceeds $F_{\lim(\mathrm{BMS})}(100)$. [All programs, proofs and bounded checks](js-golf/README.md)

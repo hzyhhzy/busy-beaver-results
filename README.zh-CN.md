@@ -18,3 +18,7 @@ $BB(20)$ 一行的三个下标取自第 200 轮的前三棵树。仓库原版、
 $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
+
+## JavaScript 大数高尔夫
+
+[82 字节程序](js-golf/bms-7.golf.js) 的返回值超过 $F_{\lim(\mathrm{BMS})}(7)$，[87 字节程序](js-golf/bms-100.golf.js) 的返回值超过 $F_{\lim(\mathrm{BMS})}(100)$。[全部程序、证明与有界核验](js-golf/README.zh-CN.md)

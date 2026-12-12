@@ -2,7 +2,8 @@
 
 | Lower bound | Transition table | Construction and proof |
 | --- | --- | --- |
-| $BB(66)>F_{\lim(\mathrm{BMS})}(7)$ | [66-state table](bb66/BMS-66-x7.tm) | [BMS machine and proof](bb66/README.md) · [Bounds by state count](bb68/README.md) |
+| $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ | [65-state table](bb64-65/BMS-65-x7.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
+| $BB(64)>F_{\lim(\mathrm{BMS})}(6)$ | [64-state table](bb64-65/BMS-64-x6.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43-state table](bb43/transitions.txt) | [BO machine](bb43/README.md) |
 | $BB(30)>F_{\varphi_4(0)}(5)$ | [30-state table](bb24-27-30/lprss-30.tm) | [LPrSS machine](bb24-27-30/README.md) |
 | $BB(27)>F_{\varphi_3(0)}(5)$ | [27-state table](bb24-27-30/lprss-27.tm) | [LPrSS machine](bb24-27-30/README.md) |

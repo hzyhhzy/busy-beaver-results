@@ -2,7 +2,8 @@
 
 | 下界 | 转移表 | 构造与证明 |
 | --- | --- | --- |
-| $BB(66)>F_{\lim(\mathrm{BMS})}(7)$ | [66 态表](bb66/BMS-66-x7.tm) | [BMS 图灵机与证明](bb66/README.zh-CN.md) · [按状态数列出的下界](bb68/README.zh-CN.md) |
+| $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ | [65 态表](bb64-65/BMS-65-x7.tm) | [BMS 图灵机与证明](bb64-65/README.zh-CN.md) · [按状态数列出的下界](bb68/README.zh-CN.md) |
+| $BB(64)>F_{\lim(\mathrm{BMS})}(6)$ | [64 态表](bb64-65/BMS-64-x6.tm) | [BMS 图灵机与证明](bb64-65/README.zh-CN.md) · [按状态数列出的下界](bb68/README.zh-CN.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43 态表](bb43/transitions.txt) | [BO 图灵机](bb43/README.zh-CN.md) |
 | $BB(30)>F_{\varphi_4(0)}(5)$ | [30 态表](bb24-27-30/lprss-30.tm) | [LPrSS 图灵机](bb24-27-30/README.zh-CN.md) |
 | $BB(27)>F_{\varphi_3(0)}(5)$ | [27 态表](bb24-27-30/lprss-27.tm) | [LPrSS 图灵机](bb24-27-30/README.zh-CN.md) |

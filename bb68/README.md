@@ -8,10 +8,14 @@ The machine starts in state 0 on an all-zero, two-way infinite binary tape. Each
 
 ## BMS bounds by state count
 
+The [64- and 65-state construction and proof](../bb64-65/README.md) covers the first three transition tables.
+
 Each row gives $BB(s)>F_\Lambda(x)$. The middle column is the largest input certified by a machine in this collection using at most $s$ states. Each link in the last column opens a complete table with exactly $s$ states, labelled by the input that table certifies. A dash marks an input inherited by adding unreachable states, which preserves the running time. For example, the 71-state machine gives the input 15 at 72 states as well.
 
 | Working states $s$ | Input $x$ | Transition tables at exactly $s$ states, by input |
 | ---: | ---: | --- |
+| 64 | $6$ | [4](../bb64-65/BMS-64-x4.tm) · [6](../bb64-65/BMS-64-x6.tm) |
+| 65 | $7$ | [7](../bb64-65/BMS-65-x7.tm) |
 | 66 | $7$ | [7](../bb66/BMS-66-x7.tm) |
 | 67 | $7$ | — |
 | 68 | $7$ | [6](BMS-68-x6.tm) |

@@ -6,7 +6,7 @@ $$
 \mathrm{time}(M_{61},S)>F_{B_8}(7)=F_{\lim(\mathrm{BMS})}(7).
 $$
 
-The seed occupies 279 cells and contains 270 ones. On an all-zero tape the same state 0 halts in one move. The 66-state machine generates $S$ from a blank tape as part of its run. [61-state table](BMS-61-seeded-x7.tm) · [66-state blank-tape result and hierarchy conventions](../README.md)
+The seed occupies 279 cells and contains 270 ones. On an all-zero tape the same state 0 halts in one move. The 66-state machine generates $S$ from a blank tape. The [new 65-state machine](../../bb64-65/README.md) reaches the same configuration after the first copy and proves $BB(65)>F_\Lambda(7)$. [61-state table](BMS-61-seeded-x7.tm) · [66-state blank-tape result and hierarchy conventions](../README.md)
 
 ## Sharing the two scans
 

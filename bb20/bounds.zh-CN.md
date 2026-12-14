@@ -239,22 +239,22 @@ $$
 
 $$
  \rho=\omega^{\xi_1}+\cdots+\omega^{\xi_8},\qquad
- \Lambda=\rho+\omega^8+\omega^6+\omega^3+\omega^2\cdot7+\omega+55 .
+ \xi_*=\rho+\omega^8+\omega^6+\omega^3+\omega^2\cdot7+\omega+55 .
 $$
 
 则
 
 $$
- \boxed{H_\Lambda(100)<U<T_0<T<T_+<H_{\Lambda+1}(100).}
+ \boxed{H_{\xi_*}(100)<U<T_0<T<T_+<H_{\xi_*+1}(100).}
 $$
 
-这是输入 100 时三张表能达到的最大 Hardy 下标，范围为 $\varepsilon_0$ 以下。因而 $BB(20)>H_\Lambda(100)$ 以及 $\Sigma(20)>H_\Lambda(100)$。
+这是输入 100 时三张表能达到的最大 Hardy 下标，范围为 $\varepsilon_0$ 以下。因而 $BB(20)>H_{\xi_*}(100)$ 以及 $\Sigma(20)>H_{\xi_*}(100)$。
 
 **证明。** 在康托正规形中直接拼接对应于 Hardy 函数复合，且 $H_{\omega^\xi}=F_\xi$。末尾的 $55$ 先将输入升到 $155$，随后 $F_1(155)=311$。若将 $55$ 改成 $56$，这一步给出 $F_1(156)=313$。再从七份 $\omega^2$ 中取出最右的一份，故
 
 $$
- H_\Lambda(100)=\mathcal L(F_2(311)),\qquad
- H_{\Lambda+1}(100)=\mathcal L(F_2(313)).
+ H_{\xi_*}(100)=\mathcal L(F_2(311)),\qquad
+ H_{\xi_*+1}(100)=\mathcal L(F_2(313)).
 $$
 
 精确整数比较给出
@@ -263,7 +263,7 @@ $$
  F_2(311)=312\cdot2^{312}-1<X<X+1<314\cdot2^{314}-1=F_2(313).
 $$
 
-由第 5 节和 $\mathcal L$ 的严格递增性即得夹逼。尤其是 $N(\Lambda+1)=56\le100$。对任意 $\Lambda<\zeta<\varepsilon_0$，由逐点比较引理有 $\Lambda+1\preceq_{100}\zeta$，从而 $H_\zeta(100)\ge H_{\Lambda+1}(100)>T_+$。这一步保证所有更大的下标都超过三台机器，不能仅凭相邻两项的大小就断言最大性。
+由第 5 节和 $\mathcal L$ 的严格递增性即得夹逼。尤其是 $N(\xi_*+1)=56\le100$。对任意 $\xi_*<\zeta<\varepsilon_0$，由逐点比较引理有 $\xi_*+1\preceq_{100}\zeta$，从而 $H_\zeta(100)\ge H_{\xi_*+1}(100)>T_+$。这一步保证所有更大的下标都超过三台机器，不能仅凭相邻两项的大小就断言最大性。
 
 ## 核验范围
 

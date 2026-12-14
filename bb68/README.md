@@ -4,13 +4,13 @@ $$
 BB(68)\ \ge\ \mathrm{time}(M)\ >\ F_{\lim(\mathrm{BMS})}(6)=F_{B_7}(6).
 $$
 
-The machine starts in state 0 on an all-zero, two-way infinite binary tape. Each transition writes one bit and moves one cell. $BB(s)$ counts the greatest halting time over machines with $s$ working states and a separate halt exit. For the ordinary short BM4 fundamental sequences, put $B_r=(0^r)(1^r)$ and $\Lambda=\lim(\mathrm{BMS})$, with $F_\Lambda(x)=F_{B_{x+1}}(x)$. We use $F_0(x)=x+1$, successor iteration $x+1$ times, and $F_\lambda(x)=F_{\lambda[x]}(x)$ at limits. [Binary transition table](BMS-68-x6.tm)
+The machine starts in state 0 on an all-zero, two-way infinite binary tape. Each transition writes one bit and moves one cell. $BB(s)$ counts the greatest halting time over machines with $s$ working states and a separate halt exit. For the ordinary short BM4 fundamental sequences, put $B_r=(0^r)(1^r)$, with $F_{\lim(\mathrm{BMS})}(x)=F_{B_{x+1}}(x)$. We use $F_0(x)=x+1$, successor iteration $x+1$ times, and $F_\lambda(x)=F_{\lambda[x]}(x)$ at limits. [Binary transition table](BMS-68-x6.tm)
 
 ## BMS bounds by state count
 
 The [64- and 65-state construction and proof](../bb64-65/README.md) covers the first three transition tables.
 
-Each row gives $BB(s)>F_\Lambda(x)$. The middle column is the largest input certified by a machine in this collection using at most $s$ states. Each link in the last column opens a complete table with exactly $s$ states, labelled by the input that table certifies. A dash marks an input inherited by adding unreachable states, which preserves the running time. For example, the 71-state machine gives the input 15 at 72 states as well.
+Each row gives $BB(s)>F_{\lim(\mathrm{BMS})}(x)$. The middle column is the largest input certified by a machine in this collection using at most $s$ states. Each link in the last column opens a complete table with exactly $s$ states, labelled by the input that table certifies. A dash marks an input inherited by adding unreachable states, which preserves the running time. For example, the 71-state machine gives the input 15 at 72 states as well.
 
 | Working states $s$ | Input $x$ | Transition tables at exactly $s$ states, by input |
 | ---: | ---: | --- |

@@ -1,9 +1,9 @@
 # A 66-state binary machine exceeding the BMS diagonal · [中文版](README.zh-CN.md)
 
-The machine starts in state 0 on an all-zero, two-way infinite tape. With 66 working states and a separate halt exit, it halts after more than $F_\Lambda(7)$ moves. Here $\Lambda=\lim(\mathrm{BMS})$, $B_h=(0^h)(1^h)$, and the short BM4 fundamental sequences give $F_\Lambda(7)=F_{B_8}(7)$. Thus
+The machine starts in state 0 on an all-zero, two-way infinite tape. With 66 working states and a separate halt exit, it halts after more than $F_{\lim(\mathrm{BMS})}(7)$ moves. Here $B_h=(0^h)(1^h)$, and the short BM4 fundamental sequences give $F_{\lim(\mathrm{BMS})}(7)=F_{B_8}(7)$. Thus
 
 $$
-BB(66)\ \ge\ \mathrm{time}(M_{66})\ >\ F_\Lambda(7).
+BB(66)\ \ge\ \mathrm{time}(M_{66})\ >\ F_{\lim(\mathrm{BMS})}(7).
 $$
 
 Each row gives the state number followed by its instructions on 0 and 1. An instruction such as `1R7` writes 1, moves right and enters state 7. The destination `H` halts. [66-state transition table](BMS-66-x7.tm)
@@ -49,6 +49,6 @@ To compare the local reference instructions with the upstream data, pass a copy 
 
 ## Seeded execution and the 65-state candidate
 
-The 61-state interpreter exceeds $F_\Lambda(7)$ when started on ten prepared runs of 27 ones each. Its blank-tape run halts in one move. [Seed layout and proof](seeded-61/README.md) · [61-state transition table](seeded-61/BMS-61-seeded-x7.tm)
+The 61-state interpreter exceeds $F_{\lim(\mathrm{BMS})}(7)$ when started on ten prepared runs of 27 ones each. Its blank-tape run halts in one move. [Seed layout and proof](seeded-61/README.md) · [61-state transition table](seeded-61/BMS-61-seeded-x7.tm)
 
-The 65-state candidate assigns both the startup counter test and a workspace scan to state 48. After 5,293 moves on the blank tape it reads 0 in that state. The table gives the scanning instruction `0R49` and startup needs `0R20`. Overriding just move 5,294 produces the full seed with the head on its rightmost 1 after 5,634 moves. This earlier candidate requires one external instruction. The [new 65-state machine](../bb64-65/README.md) resolves the conflict and proves $BB(65)>F_\Lambda(7)$ from a blank tape. Run `python -B candidate-65/check_open65.py` to reproduce the conflict. [Candidate table and state map](candidate-65/candidate.json) · [Diagnostic](candidate-65/check_open65.py)
+The 65-state candidate assigns both the startup counter test and a workspace scan to state 48. After 5,293 moves on the blank tape it reads 0 in that state. The table gives the scanning instruction `0R49` and startup needs `0R20`. Overriding just move 5,294 produces the full seed with the head on its rightmost 1 after 5,634 moves. This earlier candidate requires one external instruction. The [new 65-state machine](../bb64-65/README.md) resolves the conflict and proves $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ from a blank tape. Run `python -B candidate-65/check_open65.py` to reproduce the conflict. [Candidate table and state map](candidate-65/candidate.json) · [Diagnostic](candidate-65/check_open65.py)

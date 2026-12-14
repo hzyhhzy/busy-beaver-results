@@ -1,9 +1,9 @@
 # 从空白带启动的 64 态和 65 态二色 BMS 图灵机 · [English](README.md)
 
-采用普通 BM4 短基本列，记 $B_h=(0^h)(1^h)$，$\Lambda=\lim(\mathrm{BMS})$，$F_\Lambda(x)=F_{B_{x+1}}(x)$。下列两台机器给出
+采用普通 BM4 短基本列，记 $B_h=(0^h)(1^h)$，$F_{\lim(\mathrm{BMS})}(x)=F_{B_{x+1}}(x)$。下列两台机器给出
 
 $$
-BB(64)>F_\Lambda(6),\qquad BB(65)>F_\Lambda(7).
+BB(64)>F_{\lim(\mathrm{BMS})}(6),\qquad BB(65)>F_{\lim(\mathrm{BMS})}(7).
 $$
 
 $BB(s)$ 取有 $s$ 个工作态的二色机在全零双向带上的最大停机步数。转移表按「状态号、读 0 指令、读 1 指令」排列。从状态 0 启动，每步先写一位，再移动一格。`H` 是独立的停机出口。三份表都不需要初始数据或中途改指令。

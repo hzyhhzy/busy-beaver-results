@@ -1,6 +1,6 @@
 # 一台达到 $Z_\omega$ 级别的 208 态忙碌海狸候选机 · [English](README.md)
 
-[转移表](machine.tm) · [整数规则](integer.py) · [λ 程序](program.lam) · [数学证明](theory.zh-CN.md) · [机器证明](machine.zh-CN.md) · [FGH 比较](hierarchy.zh-CN.md) · [核验脚本](verify.py) · [来源](ATTRIBUTION.md)
+[转移表](machine.tm) · [整数规则](integer.py) · [λ 程序](program.lam) · [数学证明](theory.zh-CN.md) · [机器证明](machine.zh-CN.md) · [FGH 比较](hierarchy.zh-CN.md) · [Lean 证明](lean/README.zh-CN.md) · [核验脚本](verify.py) · [来源](ATTRIBUTION.md)
 
 $$
 \boxed{\displaystyle BB(208)>F_{\mathrm{PTO}(Z_\omega)+1}(255)}
@@ -12,7 +12,19 @@ $$
 
 1. [整数规则](integer.py)用行记录先前的表、层数和位置映射。递归时可以降层追加恒等行，也可以回到旧表，带去一份改号后的当前表。[第一部分](theory.zh-CN.md)证明递归终止，并证明空表上的计数函数最终严格超过每个 $Z_\omega$ 可证全的一元数值程序。
 2. [第二部分](machine.zh-CN.md)证明这台二色机从空带出发，把加速版整数程序迭代 256 次并停机。第一轮已经超过高为 $2^{2048}$ 的 2 的指数塔。程序输出的每一单位都需要至少一个机器步。
-3. [第三部分](hierarchy.zh-CN.md)给出调用树上的基本列，证明序型等于 $\mathrm{PTO}(Z_\omega)$，并逐轮比较余下 255 轮与 FGH。这里对每个 $n\ge255$ 直接核算所需的资源，因此可以指定输入 255。
+3. [第三部分](hierarchy.zh-CN.md)给出调用树上的基本列，证明序型等于 $\mathrm{PTO}(Z_\omega)$，并逐轮比较余下 255 轮与 FGH。对每个输入都有直接比较 $F_{\mathrm{PTO}(Z_\omega)}(n)<B(16n+19)$。
+
+## Lean 形式化
+
+[BB208.lean](lean/BB208.lean) 证明了这台机器从全零带启动后停机，步数超过上式中由具体基本列确定的数值。还可以把起点换成 **8 到 $2^{2048}$ 之间的任意整数**，仍迭代 255 次，再以结果为高度构造一个底数为 2 的指数塔。机器的停机步数依然更大。见[机器定理](lean/BB208.lean)和[第三部分第 5 节](hierarchy.zh-CN.md)。
+
+形式化还包括层级方程、对所有 $Z_\omega$ 可证全数值程序的最终严格支配，以及把可证良序嵌入调用树序。反方向的序型比较，即对每个固定根高度在有限阶算术内部证明良基性，采用纸面论证。[形式化范围与模块导读](lean/README.zh-CN.md)
+
+使用 Lean 4.33.1 和 Python 3.10 或更高版本，在本目录运行
+
+```sh
+python -B lean/check.py --replay
+```
 
 ## 复现有限核验
 
@@ -34,4 +46,4 @@ python -B verify.py
 
 [证书目录](certificate)包含启动数据、文法、第二种格式的转移表、逻辑入口、四符号参考规则和局部窗口。脚本核验完整启动和每一个局部窗口，后续运行的覆盖性和终止性由证明给出。
 
-本版提供纸面证明和可执行核验。208 是目前构造所需的工作态数，未证明最优。
+这台机器使用 208 个工作态，未证明最优。

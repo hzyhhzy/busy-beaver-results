@@ -1,11 +1,11 @@
 # 一台超过 BMS 对角值的 66 态二色图灵机 · [English](README.md)
 
-令 $B_h=(0^h)(1^h)$，$\Lambda=\lim(\mathrm{BMS})$。沿用短基本列约定 $F_\Lambda(x)=F_{B_{x+1}}(x)$。从全零双向纸带、工作态 0 出发，下面的机器 $M_{66}$ 停机，且
+令 $B_h=(0^h)(1^h)$。沿用短基本列约定 $F_{\lim(\mathrm{BMS})}(x)=F_{B_{x+1}}(x)$。从全零双向纸带、工作态 0 出发，下面的机器 $M_{66}$ 停机，且
 
 $$
 BB(66)\ \ge\ \mathrm{time}(M_{66})
 \ge\ \mathrm{time}(\text{BM4-67-x7})
->\ F_\Lambda(7)=F_{B_8}(7).
+>\ F_{\lim(\mathrm{BMS})}(7)=F_{B_8}(7).
 $$
 
 表中有 66 个工作态、两个带符号和一个单独的停机出口。每行是“状态、读 0 指令、读 1 指令”，例如 `1R7` 表示写 1、右移、进入状态 7。`H` 表示停机。[完整转移表](BMS-66-x7.tm) · [maxilism 的 67 态原表和 BMS 下界证明](https://github.com/maxilism/busy-beaver-research/tree/dbf59fa2930e2c01f21978e80c213a74956fbea7/support/verification/bb-x-2/bm4-milestones)
@@ -51,6 +51,6 @@ node replay66.cjs
 
 ## 61 态预置种子及 65 态候选
 
-从已写好的十段 $1^{27}$ 出发，61 态解释器停机且耗时仍严格超过 $F_\Lambda(7)$。该表在全零带上一步停机。种子的布局、扫描合并与运行时间的证明见单独文档。[61 态预置种子证明](seeded-61/README.zh-CN.md) · [61 态转移表](seeded-61/BMS-61-seeded-x7.tm)
+从已写好的十段 $1^{27}$ 出发，61 态解释器停机且耗时仍严格超过 $F_{\lim(\mathrm{BMS})}(7)$。该表在全零带上一步停机。种子的布局、扫描合并与运行时间的证明见单独文档。[61 态预置种子证明](seeded-61/README.zh-CN.md) · [61 态转移表](seeded-61/BMS-61-seeded-x7.tm)
 
-65 态候选把启动计数检测和工作区扫描合并到状态 48。在全零带上完成 5,293 步后，状态 48 读到 0。表中这一项是工作区扫描使用的 `0R49`，启动收尾需要 `0R20`。仅在第 5,294 步手动执行后者，第 5,634 步便得到完整种子，读头停在最右端的 1。这张旧候选表需要一次外部干预。[新版 65 态机](../bb64-65/README.zh-CN.md)已解决这个冲突，从全零带独立启动并证明了 $BB(65)>F_\Lambda(7)$。执行 `python -B candidate-65/check_open65.py` 可复核这个分歧。[候选表及状态映射](candidate-65/candidate.json) · [复核程序](candidate-65/check_open65.py)
+65 态候选把启动计数检测和工作区扫描合并到状态 48。在全零带上完成 5,293 步后，状态 48 读到 0。表中这一项是工作区扫描使用的 `0R49`，启动收尾需要 `0R20`。仅在第 5,294 步手动执行后者，第 5,634 步便得到完整种子，读头停在最右端的 1。这张旧候选表需要一次外部干预。[新版 65 态机](../bb64-65/README.zh-CN.md)已解决这个冲突，从全零带独立启动并证明了 $BB(65)>F_{\lim(\mathrm{BMS})}(7)$。执行 `python -B candidate-65/check_open65.py` 可复核这个分歧。[候选表及状态映射](candidate-65/candidate.json) · [复核程序](candidate-65/check_open65.py)

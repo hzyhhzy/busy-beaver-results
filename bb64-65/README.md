@@ -3,10 +3,10 @@
 The two main tables give the following running-time bounds.
 
 $$
-BB(64)>F_\Lambda(6),\qquad BB(65)>F_\Lambda(7).
+BB(64)>F_{\lim(\mathrm{BMS})}(6),\qquad BB(65)>F_{\lim(\mathrm{BMS})}(7).
 $$
 
-We use the ordinary short BM4 fundamental sequences. Write $B_h=(0^h)(1^h)$ and $\Lambda=\lim(\mathrm{BMS})$, with $F_\Lambda(x)=F_{B_{x+1}}(x)$. The [hierarchy conventions and bounds by state count](../bb68/README.md) apply throughout.
+We use the ordinary short BM4 fundamental sequences. Write $B_h=(0^h)(1^h)$, with $F_{\lim(\mathrm{BMS})}(x)=F_{B_{x+1}}(x)$. The [hierarchy conventions and bounds by state count](../bb68/README.md) apply throughout.
 
 Each machine starts in state 0 on a two-way infinite tape of zeros. Each row lists the state number and its instructions on 0 and 1. For example, `1R6` writes 1, moves one cell right and enters state 6. The separate halt exit `H` does not count as a working state. $BB(s)$ is the maximum halting time for $s$ working states and two symbols.
 

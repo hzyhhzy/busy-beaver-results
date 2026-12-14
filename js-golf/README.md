@@ -8,15 +8,15 @@ These programs are scored by JavaScript source bytes. The bounds apply to the in
 for(a={},n=i=d=j=18n;i;)j--?a[++i]=(x=a[i-d]??=j<9&&d)>d-j+8n?x+d:x:j=d=a[i--],++n
 ~~~
 
-We use the ordinary short BM4 fundamental sequences. Write $\Lambda=\lim(\mathrm{BMS})$, $B_k=(0^k)(1^k)$ and $F_\Lambda(x)=F_{B_{x+1}}(x)$. The proof uses the well-foundedness of ordinary BMS, its parent formula and the fixed-index counting lemmas.
+We use the ordinary short BM4 fundamental sequences. Write $B_k=(0^k)(1^k)$ and $F_{\lim(\mathrm{BMS})}(x)=F_{B_{x+1}}(x)$. The proof uses the well-foundedness of ordinary BMS, its parent formula and the fixed-index counting lemmas.
 
 | No-input script | Bytes | Height $h$ | Return value exceeds |
 |---|---:|---:|---|
-| [Full copy](bms-7.golf.js) | 82 | 10 | $F_\Lambda(7)$ |
-| [Full copy](bms-47.golf.js) | 84 | 50 | $F_\Lambda(47)$ |
-| [Full copy](bms-97.golf.js) | 85 | 100 | $F_\Lambda(97)$ |
-| [Full copy](bms-100.golf.js) | 87 | 103 | $F_\Lambda(100)$ |
-| [Short copy](short-7.golf.js) | 85 | 10 | $F_\Lambda(7)$ |
+| [Full copy](bms-7.golf.js) | 82 | 10 | $F_{\lim(\mathrm{BMS})}(7)$ |
+| [Full copy](bms-47.golf.js) | 84 | 50 | $F_{\lim(\mathrm{BMS})}(47)$ |
+| [Full copy](bms-97.golf.js) | 85 | 100 | $F_{\lim(\mathrm{BMS})}(97)$ |
+| [Full copy](bms-100.golf.js) | 87 | 103 | $F_{\lim(\mathrm{BMS})}(100)$ |
+| [Short copy](short-7.golf.js) | 85 | 10 | $F_{\lim(\mathrm{BMS})}(7)$ |
 
 Evaluate the source as a non-strict JavaScript script in a fresh environment. All five files are ASCII with no final newline. The last iteration of the `for` loop evaluates a comma expression ending in `++n`. That BigInt is the script's completion value. There is no standard output. We assume sufficient time, object storage and BigInt capacity for any finite computation. All unbounded indices and counts use BigInt.
 
@@ -72,9 +72,9 @@ $$
 
 Row 0 of column $h-3$ reaches 0. In column $h$, row 0 reaches $h-3$ through $h-2$ and row 1 points directly to $h-3$. All $h-1$ rows of column $h+1$ point to $h$. The remaining $h-3$ columns point to their immediate predecessors in row 0. The ten-row instance selects `0,7,10,11,12,13,14,15,16,17,18`.
 
-Put $x=h-3$. The required numbers of edges per column are $0,1,2,x+2$ followed by $x$ ones. Each required edge goes to the preceding selected column along a nonempty ancestor chain in the same row. This covers $\Sigma(W(B_{x+1})Z^x)$ with its final column aligned. The [fixed-index comparison](../bb68/lemmas/fixed-index.md) gives at least $e_{F_\Lambda(x)}$ empty-column deletions on the ordinary $[1]$ trajectory of this prefix, where $e_0=1$ and $e_{m+1}=2^{e_m}$.
+Put $x=h-3$. The required numbers of edges per column are $0,1,2,x+2$ followed by $x$ ones. Each required edge goes to the preceding selected column along a nonempty ancestor chain in the same row. This covers $\Sigma(W(B_{x+1})Z^x)$ with its final column aligned. The [fixed-index comparison](../bb68/lemmas/fixed-index.md) gives at least $e_{F_{\lim(\mathrm{BMS})}(x)}$ empty-column deletions on the ordinary $[1]$ trajectory of this prefix, where $e_0=1$ and $e_{m+1}=2^{e_m}$.
 
-At the level of completed pops and their associated copies, each step preserves the prefix obtained by dropping the last slot and reduces length by at most one. A run continued to the empty word must therefore visit every designated prefix. In particular, the extra slots after $M[1]$ eventually disappear, and each ordinary empty-column deletion costs at least one actual empty pop. The script stops at $i=0$, leaving only empty root addresses $C-K,\ldots,0$. The initial count $K$ covers the omitted $K-C+1$ empty pops. The first precomputed pop was positive. Consequently $n\ge e_{F_\Lambda(x)}>F_\Lambda(x)$.
+At the level of completed pops and their associated copies, each step preserves the prefix obtained by dropping the last slot and reduces length by at most one. A run continued to the empty word must therefore visit every designated prefix. In particular, the extra slots after $M[1]$ eventually disappear, and each ordinary empty-column deletion costs at least one actual empty pop. The script stops at $i=0$, leaving only empty root addresses $C-K,\ldots,0$. The initial count $K$ covers the omitted $K-C+1$ empty pops. The first precomputed pop was positive. Consequently $n\ge e_{F_{\lim(\mathrm{BMS})}(x)}>F_{\lim(\mathrm{BMS})}(x)$.
 
 ## 4. The 85-byte short copy
 
@@ -84,7 +84,7 @@ The threshold proof in Section 1 still applies. At the second seam keep only the
 
 The first five control rows are $9,7,5,3,1$, each cutting to the adjacent column. Retaining low rows and inheriting higher ones gives parent $\min(u-1,\lfloor(8-s)/2\rfloor)$ in column $1\le u\le5$, row $0\le s\le8$. Cut six runs from row 8 of column 5 to 0, producing columns 6 through 9 and the lowest seven rows of column 10. Cut seven runs from row 6 of column 10 to 6. It keeps parent 9 in row 0 of column 10 and copies columns 7 through 9 to columns 11 through 13. In the prefix ending at column 13 select `0,3,5,6,7,8,9,10,11,12,13`. The two lowest rows of column 5 reach 3, all nine rows of column 6 point to 5, and the bottom row of each following column points to its predecessor. This gives the same cover with $x=7$.
 
-At $i=0$ the script has just popped the positive distance in row 1 of column 1. Continuing would write and then pop $K-1$ empty slots, leaving the root and the bottom of column 1. Processing that last positive slot would leave $2K-1$ empty slots. The early exit thus omits at most $3K-2$ empty pops. With $F=F_\Lambda(7)\ge2$, the return value is at least $8+(K-1)e_F-(3K-2)>F$.
+At $i=0$ the script has just popped the positive distance in row 1 of column 1. Continuing would write and then pop $K-1$ empty slots, leaving the root and the bottom of column 1. Processing that last positive slot would leave $2K-1$ empty slots. The early exit thus omits at most $3K-2$ empty pops. With $F=F_{\lim(\mathrm{BMS})}(7)\ge2$, the return value is at least $8+(K-1)e_F-(3K-2)>F$.
 
 ## 5. Bounded verification
 

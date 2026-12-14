@@ -2,6 +2,7 @@
 
 | Lower bound | Transition table | Construction and proof |
 | --- | --- | --- |
+| $BB(208)>F_{\mathrm{PTO}(Z_\omega)+1}(255)$ | [208-state table](bb208/machine.tm) | [Machine and proof at the level of $Z_\omega$](bb208/README.md) |
 | $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ | [65-state table](bb64-65/BMS-65-x7.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
 | $BB(64)>F_{\lim(\mathrm{BMS})}(6)$ | [64-state table](bb64-65/BMS-64-x6.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43-state table](bb43/transitions.txt) | [BO machine](bb43/README.md) |
@@ -12,6 +13,8 @@
 | $BB(20)>F_\alpha(F_\beta(F_\gamma(100)))$ | [20-state table](bb20/root-20.bbchallenge.txt) | [Forest machine](bb20/README.md) · [Sharper bound](bb20/bounds.zh-CN.md) · [About 12.82% more steps than Champions revision 12390](bb20/runtime.md) |
 | Under I3, $BB(25)>q(6,3)$ | [25-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Row 6 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.md) |
 | Under I3, $BB(26)>q(17,5)$ | [26-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Row 17 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.md) |
+
+The $BB(208)$ bound uses no large cardinal axiom. $Z_\omega$ is the union of arithmetic at all finite orders, and $\mathrm{PTO}$ denotes the proof-theoretic ordinal. At successors use $F_{\alpha+1}(n)=F_\alpha^{[n]}(n)$. [Fundamental sequences and the proof for 255](bb208/hierarchy.md) · [Finite checks](bb208/verify.py)
 
 The three indices in the $BB(20)$ row come from the first three trees at round 200. This bound holds for the original repository machine, Champions revision 12390 and the current machine.
 

@@ -1,0 +1,29 @@
+-- Expand I, P and L. Keep the binding of R.
+let I = \a. a in
+let P = \n f x. n (\g h. h (g f)) (\_. x) I in
+let L = \y x a. x P y (\d. a) in
+let R = \f x. f (f (f (f x))) in
+
+let T = \t w n h.
+  let r = w n I
+    (\v a k f u.
+       v u I
+         (\z i l g m.
+           L (f i) i m
+             (L (g i) i m
+                (t t
+                  (\y b c.
+                    w (v y b c)
+                      (\x. b
+                         (L i x x
+                            (v (m x) I
+                              (\y j s p q.
+                                 L x (f (p j)) q
+                                   (L (f (p j)) x q
+                                     (L l s (p j) q)))))) c)
+                  (m m) k))))
+  in r (h (\q e x. q (\y b c. c e x (P h) b (e y b c))
+                     (t t e x (P h))))
+       (\e x. x x) w r
+in
+R (R (R (R (T T (\y b c. y) R)))) R

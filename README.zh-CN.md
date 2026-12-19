@@ -31,6 +31,15 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
+## 三色与四色图灵机
+
+| 下界 | 转移表 | 证明与复核 |
+| --- | --- | --- |
+| $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ | [Tri12](multicolor/tri/tri12.txt) | [变长括号编码](multicolor/tri/README.zh-CN.md) · [复核](multicolor/tri/verify.py) |
+| $BB(7,4)>f_{\omega\uparrow\uparrow 9}(10^{24})$ | [Quad7](multicolor/quad/quad7.txt) | [单格括号编码](multicolor/quad/README.zh-CN.md) · [复核](multicolor/quad/verify.py) |
+
+[与 Champions 已公布下界的比较及复现方法](multicolor/README.zh-CN.md)
+
 ## JavaScript 大数高尔夫
 
 [82 字节程序](js-golf/bms-7.golf.js) 的返回值超过 $F_{\lim(\mathrm{BMS})}(7)$，[87 字节程序](js-golf/bms-100.golf.js) 的返回值超过 $F_{\lim(\mathrm{BMS})}(100)$。[全部程序、证明与有界核验](js-golf/README.zh-CN.md)

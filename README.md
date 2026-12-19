@@ -31,6 +31,15 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
+## Three- and four-symbol machines
+
+| Lower bound | Transition table | Proof and checks |
+| --- | --- | --- |
+| $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ | [Tri12](multicolor/tri/tri12.txt) | [Variable-length brackets](multicolor/tri/README.zh-CN.md) · [Checks](multicolor/tri/verify.py) |
+| $BB(7,4)>f_{\omega\uparrow\uparrow 9}(10^{24})$ | [Quad7](multicolor/quad/quad7.txt) | [Single-cell brackets](multicolor/quad/README.zh-CN.md) · [Checks](multicolor/quad/verify.py) |
+
+[Comparison with published Champions bounds and reproduction instructions](multicolor/README.md)
+
 ## JavaScript code golf
 
 The [82-byte script](js-golf/bms-7.golf.js) returns an integer greater than $F_{\lim(\mathrm{BMS})}(7)$, and the [87-byte script](js-golf/bms-100.golf.js) exceeds $F_{\lim(\mathrm{BMS})}(100)$. [All programs, proofs and bounded checks](js-golf/README.md)

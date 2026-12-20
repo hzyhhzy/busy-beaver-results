@@ -1,5 +1,7 @@
 # Tri12 与 Quad7 · [English](README.md)
 
+后续结果见[3 至 10 色完整表](../multicolor-e0/records.zh-CN.md)。原 Tri12 加强了下界，7×4 的新表 [Carry7x4](../multicolor-e0/Carry7x4.txt) 已给出 $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$。以下保留原结论及其比较版本。
+
 两台机器都从全零双向带出发，A 读第 0 格，工作态数不含 Z。$T$ 为包括停机转移的总步数。下表给出 $BB(n,m)\ge T>B$，其中 $m$ 为含空白符的符号数。
 
 | 下界 $B$（右端） | 转移表 | 证明与复核 |

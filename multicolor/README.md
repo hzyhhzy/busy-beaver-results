@@ -1,5 +1,7 @@
 # Tri12 and Quad7 · [中文版](README.zh-CN.md)
 
+See the [3–10 symbol results](../multicolor-e0/README.md) for the stronger Tri12 estimate and the new [Carry7x4](../multicolor-e0/Carry7x4.txt) bound $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$. This page retains the earlier bounds and comparisons.
+
 Both machines start in state A at cell zero of an all-zero, two-way infinite tape. The state count excludes the halt state Z. The alphabet includes the blank. Each row gives $BB(n,m)\ge T>B$, where $T$ counts all steps including the halting transition.
 
 | Lower bound $B$ (right side) | Transition table | Proof and checks |

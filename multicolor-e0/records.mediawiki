@@ -1,0 +1,143 @@
+<!-- Draft only. Compare with https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111 before editing. -->
+<!-- Retain the original discovery links for unchanged machines. -->
+{| class="wikitable"
+! Domain !! Runtime !! Champions !! Discovered by !! Verification
+|-
+| BB(8,3)
+| <math>>f_{\omega\cdot 2+1}(f_7(10^{24}))</math>
+| <code>2LE2LH2RA_1LD2RG2LB_0RG1RC2RA_1LH1RD0LG_0LB1LE1LF_1RB1RZ1LE_0LF1LH2RG_0RC2LH1LB</code>
+| ctpoyo and GPT 6.3 Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/eight.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(9,3)
+| <math>>f_{\omega^2}(f_4(10^{24}))</math>
+| <code>1RC1RA0LG_2LE2LH2RB_0RI1RC2RB_1LA2RG2LD_0LD1LE1LF_0RA2LI1LE_0LF1LH2RG_0RD2LH1LD_2RD0LF1RZ</code>
+| ctpoyo and GPT 6.3 Astra (original), [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/nine.zh-CN.md H0 variant]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/nine.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(10,3)
+| <math>>f_{\omega^{\omega^2}}(10^{24})</math>
+| <code>2LC0RE1LB_2LH0LC1LC_2RJ0LA1LA_1RZ1LD2LB_1RE2RE1RJ_0RF1RF0RB_1RI0LG1LG_0LH1LH2RI_0RE2RF1LD_0LJ2LG1RB</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Deep10x3.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(11,3)
+| <math>>f_{\omega^{\omega^4+2}+\omega^{\omega^3+1}+1}(10^{24})</math>
+| <code>2LD1LD2LD_1LC1LA2LA_1RZ1LC0LB_1LE0RE2LB_1RJ1RE2RE_2RK1RF2RF_1RI1LG2LG_2RI1LH2LH_1RB0RE0RF_0LJ0LG0LF_0LK0LH0LH</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Column11x3.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(12,3)
+| <math>>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^2+1}}}}}}}}(10^{24})</math>
+| <code>2LI2RL0LI_2RH2RJ2RH_1LA2RK1LI_1LF2LD2LD_2RB0LD0LC_1RG1RG1RH_0LG0RB2LL_1LA0RJ1LA_1LE1RZ1LC_2RG2RB1LI_1RH1RB1LD_0LK0RK2LL</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/tree/204f9722537af795bcc00ba078397cf4a4d5b2ee/multicolor/tri hzyhhzy, Tri12]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(13,3)
+| <math>>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega+1}}}}}}}}}}(10^{24})</math>
+| <code>1LI0RG1LI_2RA2RG2RA_1LE2RK1LC_1LJ2LD2LD_1LM0LD0LC_0LF0RB2LL_2RF2RB1LC_1LI0RG1LH_1RI2RJ0LH_0RF0RK1RH_1RL1RB1LD_0LK0RG2LL_1LB---1RZ</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Tri13x3.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(5,4)
+| <math>>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))</math>
+| <code>2LC1RZ1RA3LC_0LE2LB1RB3RC_1RC0LB3LD3RA_3RE2LD0LD1LC_2RE0LB1RA2LD</code>
+| ctpoyo and GPT 6.3 Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/five-four.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(6,4)
+| <math>>f_{\omega^{11}}(10^{24})</math>
+| <code>3LB3LA1RZ3LB_2RB1LC1RF2LC_3LA2RD3RE2LB_0LF0RD1RD1LF_1LF0RE1RE2LF_1LF2LF1RC3RC</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Column6x4.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(7,4)
+| <math>>f_{\omega\uparrow\uparrow 20}(10^{24})</math>
+| <code>1RG1LC2RG2LC_1LC1RD3RD1LC_1LE1LA1RZ2LA_0LF1RB3RB2LC_0RB0RD3LE3LE_2RF2LE0LF2RG_3LF0RD2RB2RA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Carry7x4.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(8,4)
+| <math>>f_{\omega\uparrow\uparrow 59}(10^{24})</math>
+| <code>1RG1LC2RG2LC_1LC1RD3RD1LC_1LE1LA1LH2LA_0LF1RB3RB2LC_0RB0RD3LE3LE_2LA2LE0LF2RG_3LF0RD2RB1RZ_1LD2RH1LH3RF</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Carry8x4.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(5,5)
+| <math>>f_{\omega^{12}+\omega}(10^{24})</math>
+| <code>2LC4RE2RA3RA3LC_0LC3LC2RB3RB2LC_1RE3LB2LC3LC4RE_1LA2LB1LD1RZ4LD_1RD4LD4RB0RA4RA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Column5x5.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(3,6)
+| <math>>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)</math>
+| <code>3RB1LC3LA2RA4LA4LB_5LA3RB5LB2RC1RZ4LA_5LB3LC1LA2RC2LC3RB</code>
+| ctpoyo and GPT 6.3 Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/three-six.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(4,6)
+| <math>>f_{\omega^{18}+\omega^3+1}(10^{24})</math>
+| <code>3LC5RB3RB5LA1LA2LB_0LD1RB2RC1LD5RB2LA_0LD1RC2RB2LD3LC3LB_5RD1LD2LD5RA1RZ4RA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Gap4x6.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(3,7)
+| <math>>f_{\omega^2}^{23}(10^{24})</math>
+| <code>2RB5RB4RB4LA1LB6LA6LB_4LA3RA4RA1LC2LC4RC6LC_1RZ3RB5RA3RC2LB1LB1RA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Tail3x7.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(4,7)
+| <math>>f_{\omega\uparrow\uparrow 5}(10^{24})</math>
+| <code>4RD6RD2LA4LA0LA2LA6RB_3LC0RD5LB1RD2RD3LC1RZ_3RA3LC4LC6RD5RB2RC1RC_5LB3LD4LD1RB2RB4LC3LA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Forest4x7.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(2,8)
+| <math>>f_{\omega}(3\cdot(2\uparrow^5 4)/2+2)</math>
+| <code>4RB1LB3LA2RA2RA0LB2LA6LA_7LB5LB1LA2RB6RA2RB4RA1RZ</code>
+| ctpoyo and GPT Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/two-eight.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(3,8)
+| <math>>f_{\omega^{12}+\omega^6}(10^{24})</math>
+| <code>6RB1LC4RB5RB2LC3LC5RC5LA_7LA1LA6RA7RA5LB2LA1RZ1LB_4RC2RB0RA6RB4RC3LA2LA3LA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Swing3x8.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(4,8)
+| <math>>f_{\omega\uparrow\uparrow 13}(10^{24})</math>
+| <code>5LD3RB6RB1LA6RC2LA2LA1LB_1LC3RA6RA7RA5LB1LC5LB7RB_7RB7RA4RB1LC0RA0LD2LC3RC_2RA2LB---1RC------5LD1RZ</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Forest4x8.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(2,9)
+| <math>>f_{\omega+1}(3\uparrow^4 6)</math>
+| <code>7RB2LA4LA4LA3RA6RB2RB2LB8RA_1LA8LB1RB4LB5RA6RA1RZ5RB1RB</code>
+| ctpoyo and GPT Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/two-state.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(3,9)
+| <math>>f_{\omega^{\omega^2}+1}(f_{\omega^{\omega^2}}(10^{24}))</math>
+| <code>8LB7RB8RC1LC2LC6RA1RZ5RA4LB_0RC6RB5RB7RB2LA1LC3RA8LB5LB_0LC6RC5RC1LB2LB2LC1LC3RA4RA</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Join3x9.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/columns.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(4,9)
+| <math>>f_{\omega\uparrow\uparrow 20}(10^{24})</math>
+| <code>8LC7RC4RB1LA---0LD2LA3RA---_1LA3RC6RC7RC8LB1LA8LB7RB3RA_5LD3RB6RB1LC6RA2LC2LC1LB2LC_1RB2LB---1RA------5LD1RZ---</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Forest4x9.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|-
+| BB(2,10)
+| <math>>f_{\omega+1}^{2}(3\uparrow^4 6)</math>
+| <code>7RB2LA4LA4LA3RA6RB2RB2LB8RA9RB_1LA8LB1RB4LB5RA6RA9RA5RB1RB1RZ</code>
+| ctpoyo and GPT 6.3 Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/two-state.zh-CN.md Stronger bound]. Not independently verified.
+|-
+| BB(3,10)
+| <math>>f_{\omega\uparrow\uparrow 23}(10^{24})</math>
+| <code>9LC6RA6RA1RA8RA3LC2RB8LA2LC9LC_8RA3LB3LA1RB8RB4LC0LA5LB4LB9LC_4RB3LC6RC2RA5RB7RC1RC1RZ4LC5LB</code>
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Long3x10.txt hzyhhzy repository]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
+|}

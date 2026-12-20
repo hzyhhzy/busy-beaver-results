@@ -31,14 +31,46 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
-## 三色与四色图灵机
+## 3 至 10 色图灵机
 
-| 下界 | 转移表 | 证明与复核 |
+[构造与复现](multicolor-e0/README.zh-CN.md) · **[23 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)
+
+对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)，以下 13 格更换转移表，3 格补行，9×3 只改一条转移。比较对象为该版公布的下界。停机和增长证明待独立复核。
+
+| 空白带下界 | 转移表 | 证明 |
 | --- | --- | --- |
-| $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ | [Tri12](multicolor/tri/tri12.txt) | [变长括号编码](multicolor/tri/README.zh-CN.md) · [复核](multicolor/tri/verify.py) |
-| $BB(7,4)>f_{\omega\uparrow\uparrow 9}(10^{24})$ | [Quad7](multicolor/quad/quad7.txt) | [单格括号编码](multicolor/quad/README.zh-CN.md) · [复核](multicolor/quad/verify.py) |
+| $BB(9,3)>f_{\omega^2}(f_4(10^{24}))$ | [Return9x3](multicolor-e0/Return9x3.txt) | [单边改动](multicolor-e0/nine.zh-CN.md) |
+| $BB(10,3)>f_{\omega^{\omega^2}}(10^{24})$ | [Deep10x3](multicolor-e0/Deep10x3.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(11,3)>f_{\omega^{\omega^4+2}+\omega^{\omega^3+1}+1}(10^{24})$ | [Column11x3](multicolor-e0/Column11x3.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(12,3)>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^2+1}}}}}}}}(10^{24})$ | [Tri12x3](multicolor-e0/Tri12x3.txt) | [原表，保留旁支](multicolor-e0/forest.zh-CN.md) |
+| $BB(13,3)>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega+1}}}}}}}}}}(10^{24})$ | [Tri13x3](multicolor-e0/Tri13x3.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(6,4)>f_{\omega^{11}}(10^{24})$ | [Column6x4](multicolor-e0/Column6x4.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Carry7x4](multicolor-e0/Carry7x4.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(8,4)>f_{\omega\uparrow\uparrow 59}(10^{24})$ | [Carry8x4](multicolor-e0/Carry8x4.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(5,5)>f_{\omega^{12}+\omega}(10^{24})$ | [Column5x5](multicolor-e0/Column5x5.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,6)>f_{\omega^{18}+\omega^3+1}(10^{24})$ | [Gap4x6](multicolor-e0/Gap4x6.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(3,7)>f_{\omega^2}^{23}(10^{24})$ | [Tail3x7](multicolor-e0/Tail3x7.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,7)>f_{\omega\uparrow\uparrow 5}(10^{24})$ | [Forest4x7](multicolor-e0/Forest4x7.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,8)>f_{\omega^{12}+\omega^6}(10^{24})$ | [Swing3x8](multicolor-e0/Swing3x8.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,8)>f_{\omega\uparrow\uparrow 13}(10^{24})$ | [Forest4x8](multicolor-e0/Forest4x8.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,9)>f_{\omega^{\omega^2}+1}(f_{\omega^{\omega^2}}(10^{24}))$ | [Join3x9](multicolor-e0/Join3x9.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 
-[与 Champions 已公布下界的比较及复现方法](multicolor/README.zh-CN.md)
+[Tri12 和 Quad7](multicolor/README.zh-CN.md) 是原仓库的两台机器。这里加强了 Tri12 的证明，7×4 换用运行时间更长的 Carry7x4。9×3 由 ctpoyo 与 GPT 6.3 Astra 的原表改成，每次 H0 多用两步。上面的 9×3 下界也适用于原表。
+
+### 保持原表的六个下界改进
+
+2×8、2×9 的机器归于 ctpoyo 与 GPT Astra，另四台归于 ctpoyo 与 GPT 6.3 Astra。
+
+| 空白带下界 | 转移表 | 证明 |
+| --- | --- | --- |
+| $BB(8,3)>f_{\omega\cdot 2+1}(f_7(10^{24}))$ | [Wiki8x3](multicolor-e0/Wiki8x3.txt) | [分层递推](multicolor-e0/eight.zh-CN.md) |
+| $BB(5,4)>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))$ | [Wiki5x4](multicolor-e0/Wiki5x4.txt) | [分层递推](multicolor-e0/five-four.zh-CN.md) |
+| $BB(3,6)>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)$ | [Wiki3x6](multicolor-e0/Wiki3x6.txt) | [分层递推](multicolor-e0/three-six.zh-CN.md) |
+| $BB(2,8)>f_{\omega}(3\cdot(2\uparrow^5 4)/2+2)$ | [Wiki2x8](multicolor-e0/Wiki2x8.txt) | [分层递推](multicolor-e0/two-eight.zh-CN.md) |
+| $BB(2,9)>f_{\omega+1}(3\uparrow^4 6)$ | [Wiki2x9](multicolor-e0/Wiki2x9.txt) | [分层递推](multicolor-e0/two-state.zh-CN.md) |
+| $BB(2,10)>f_{\omega+1}^{2}(3\uparrow^4 6)$ | [Wiki2x10](multicolor-e0/Wiki2x10.txt) | [分层递推](multicolor-e0/two-state.zh-CN.md) |
 
 ## JavaScript 大数高尔夫
 

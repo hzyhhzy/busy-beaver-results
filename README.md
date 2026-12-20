@@ -31,14 +31,46 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
-## Three- and four-symbol machines
+## Machines with 3–10 symbols
 
-| Lower bound | Transition table | Proof and checks |
+[Constructions and reproduction](multicolor-e0/README.md) · **[All 23 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)
+
+Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111), thirteen rows replace the listed table, three fill gaps, and 9×3 changes one transition. These comparisons concern the published lower bounds. The proofs await independent review.
+
+| Blank-tape lower bound | Machine | Proof |
 | --- | --- | --- |
-| $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ | [Tri12](multicolor/tri/tri12.txt) | [Variable-length brackets](multicolor/tri/README.zh-CN.md) · [Checks](multicolor/tri/verify.py) |
-| $BB(7,4)>f_{\omega\uparrow\uparrow 9}(10^{24})$ | [Quad7](multicolor/quad/quad7.txt) | [Single-cell brackets](multicolor/quad/README.zh-CN.md) · [Checks](multicolor/quad/verify.py) |
+| $BB(9,3)>f_{\omega^2}(f_4(10^{24}))$ | [Return9x3](multicolor-e0/Return9x3.txt) | [One changed transition](multicolor-e0/nine.zh-CN.md) |
+| $BB(10,3)>f_{\omega^{\omega^2}}(10^{24})$ | [Deep10x3](multicolor-e0/Deep10x3.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(11,3)>f_{\omega^{\omega^4+2}+\omega^{\omega^3+1}+1}(10^{24})$ | [Column11x3](multicolor-e0/Column11x3.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(12,3)>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^2+1}}}}}}}}(10^{24})$ | [Tri12x3](multicolor-e0/Tri12x3.txt) | [Earlier table, stronger bound](multicolor-e0/forest.zh-CN.md) |
+| $BB(13,3)>f_{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega^{\omega+1}}}}}}}}}}(10^{24})$ | [Tri13x3](multicolor-e0/Tri13x3.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(6,4)>f_{\omega^{11}}(10^{24})$ | [Column6x4](multicolor-e0/Column6x4.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Carry7x4](multicolor-e0/Carry7x4.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(8,4)>f_{\omega\uparrow\uparrow 59}(10^{24})$ | [Carry8x4](multicolor-e0/Carry8x4.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(5,5)>f_{\omega^{12}+\omega}(10^{24})$ | [Column5x5](multicolor-e0/Column5x5.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,6)>f_{\omega^{18}+\omega^3+1}(10^{24})$ | [Gap4x6](multicolor-e0/Gap4x6.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(3,7)>f_{\omega^2}^{23}(10^{24})$ | [Tail3x7](multicolor-e0/Tail3x7.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,7)>f_{\omega\uparrow\uparrow 5}(10^{24})$ | [Forest4x7](multicolor-e0/Forest4x7.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,8)>f_{\omega^{12}+\omega^6}(10^{24})$ | [Swing3x8](multicolor-e0/Swing3x8.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,8)>f_{\omega\uparrow\uparrow 13}(10^{24})$ | [Forest4x8](multicolor-e0/Forest4x8.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,9)>f_{\omega^{\omega^2}+1}(f_{\omega^{\omega^2}}(10^{24}))$ | [Join3x9](multicolor-e0/Join3x9.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
+| $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 
-[Comparison with published Champions bounds and reproduction instructions](multicolor/README.md)
+The earlier [Tri12 and Quad7](multicolor/README.md) remain available. Tri12 has a stronger proof, and Carry7x4 runs longer than Quad7. The 9×3 table adds two steps per H0 to the machine by ctpoyo and GPT 6.3 Astra. The same numerical bound holds for the original.
+
+### Stronger bounds for six existing machines
+
+The 2×8 and 2×9 machines are credited to ctpoyo and GPT Astra. The other four are credited to ctpoyo and GPT 6.3 Astra.
+
+| Blank-tape lower bound | Machine | Proof |
+| --- | --- | --- |
+| $BB(8,3)>f_{\omega\cdot 2+1}(f_7(10^{24}))$ | [Wiki8x3](multicolor-e0/Wiki8x3.txt) | [Recurrence](multicolor-e0/eight.zh-CN.md) |
+| $BB(5,4)>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))$ | [Wiki5x4](multicolor-e0/Wiki5x4.txt) | [Recurrence](multicolor-e0/five-four.zh-CN.md) |
+| $BB(3,6)>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)$ | [Wiki3x6](multicolor-e0/Wiki3x6.txt) | [Recurrence](multicolor-e0/three-six.zh-CN.md) |
+| $BB(2,8)>f_{\omega}(3\cdot(2\uparrow^5 4)/2+2)$ | [Wiki2x8](multicolor-e0/Wiki2x8.txt) | [Recurrence](multicolor-e0/two-eight.zh-CN.md) |
+| $BB(2,9)>f_{\omega+1}(3\uparrow^4 6)$ | [Wiki2x9](multicolor-e0/Wiki2x9.txt) | [Recurrence](multicolor-e0/two-state.zh-CN.md) |
+| $BB(2,10)>f_{\omega+1}^{2}(3\uparrow^4 6)$ | [Wiki2x10](multicolor-e0/Wiki2x10.txt) | [Recurrence](multicolor-e0/two-state.zh-CN.md) |
 
 ## JavaScript code golf
 

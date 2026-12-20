@@ -63,6 +63,12 @@
 | [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/Carry8x4.txt hzyhhzy repository]
 | [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/forest.zh-CN.md Proof]. Not independently verified.
 |-
+| BB(4,5)
+| <math>>f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))</math>
+| <code>2LD4LD1RA3LB4LC_2RB0LC1RA2LD2RB_0LB2LC1RC4LA1RD_1RD0LC3LC1RZ4RB</code>
+| ctpoyo and GPT 6.3 Astra (original), [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/four-five.zh-CN.md A4 variant]
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/four-five.zh-CN.md Proof]. Not independently verified.
+|-
 | BB(5,5)
 | <math>>f_{\omega^{12}+\omega}(10^{24})</math>
 | <code>2LC4RE2RA3RA3LC_0LC3LC2RB3RB2LC_1RE3LB2LC3LC4RE_1LA2LB1LD1RZ4LD_1RD4LD4RB0RA4RA</code>

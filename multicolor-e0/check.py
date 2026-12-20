@@ -6,7 +6,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 TESTS = [
     'catalog.py', 'verify.py', 'ordinals.py', 'bounds.py', 'forest_input.py',
-    'family.py', 'lengths.py', 'three_six.py', 'five_four.py', 'eight.py',
+    'family.py', 'lengths.py', 'four_five.py', 'three_six.py', 'five_four.py', 'eight.py',
     'nine.py', 'two_eight.py', 'two_state.py', 'search/tail.py',
     'search/gate.py', 'search/carry.py', 'search/rebuild.py --check',
 ]

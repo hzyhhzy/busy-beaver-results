@@ -7,6 +7,7 @@
 $$
 \begin{aligned}
  T(\text{Wiki9x3})&<T(\text{Return9x3}),\\
+ T(\text{Delay4x5})&=T(\text{Wiki4x5})+4,\\
  T(\text{Tri12})&<T(\text{Tri13}),\\
  T(\text{Quad7})&<T(\text{Forest7x4})<T(\text{Carry7x4}),\\
  T(\text{Forest3x10})&<T(\text{Long3x10}),\\
@@ -18,7 +19,7 @@ $$
 \end{aligned}
 $$
 
-特别是四色的变化可以和原仓库的 [Quad7](../multicolor/quad/README.zh-CN.md) 直接比较。9×3 由[逐次比较 H0 的步数](nine.zh-CN.md)得出。对 Wiki 的其他机器没有采用相同的上界分析。
+特别是四色的变化可以和原仓库的 [Quad7](../multicolor/quad/README.zh-CN.md) 直接比较。9×3 由[逐次比较 H0 的步数](nine.zh-CN.md)得出。4×5 有[相同配置的四步延迟](four-five.zh-CN.md)。对 Wiki 的其他机器没有采用相同的上界分析。
 
 ## 1　按下降序数计时
 

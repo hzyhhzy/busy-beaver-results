@@ -1,6 +1,6 @@
 # 3 至 10 色的少状态 Busy Beaver · [English](README.md)
 
-**[23 项完整增长率、Wiki 旧值与来源](records.zh-CN.md)** · [转移串及公式 TSV](records.tsv) · [MediaWiki 草稿](records.mediawiki) · [统一增长证明](growth.zh-CN.md) · [计时上界](bounds.zh-CN.md) · [固定表森林机](forest.zh-CN.md) · [固定列机](columns.zh-CN.md) · [搜索](search/README.md)
+**[24 项完整增长率、Wiki 旧值与来源](records.zh-CN.md)** · [转移串及公式 TSV](records.tsv) · [MediaWiki 草稿](records.mediawiki) · [统一增长证明](growth.zh-CN.md) · [计时上界](bounds.zh-CN.md) · [固定表森林机](forest.zh-CN.md) · [固定列机](columns.zh-CN.md) · [搜索](search/README.md)
 
 三色的 [10 态空带机](Deep10x3.txt) 给出 $BB(10,3)>f_{\omega^{\omega^2}}(10^{24})$。四色的 [6 态空带机](Column6x4.txt) 给出 $BB(6,4)>f_{\omega^{11}}(10^{24})$。若要求固定一张表、在输入中指定任意层数，则三色和四色分别做到 **11 态、6 态**。同一张表还要能从空白带启动时，分别做到 **12 态、7 态**。这些是已实现的状态数，最少性仍待证明。
 
@@ -58,7 +58,7 @@ $$
 
 ## 与已公布数值的比较
 
-对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)。13 格有新表超过已列下界，3 格补缺，9×3 改一条转移，另 6 格只加强原表证明。见[全部原值、署名与完整公式](records.zh-CN.md)。6×5 和 5×6 已有更高的 Veblen 下标下界。本文不以局部试验代替停机证明，以下论证均待独立审阅和形式化。
+对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)。13 格有新表超过已列下界，3 格补缺，9×3 和 4×5 各改一条转移，另 6 格只加强原表证明。见[全部原值、署名与完整公式](records.zh-CN.md)。6×5 和 5×6 已有更高的 Veblen 下标下界。本文不以局部试验代替停机证明，以下论证均待独立审阅和形式化。
 
 在 13 格换表项中，除 3×7、8×4 外，原右端均可从不超过 241 的参数出发，复合不超过 20 个下标不超过 $\omega^2+2$ 的函数。原序数各层的最大有限系数至多 11。新下标均至少为 $\omega^3$。因此这十一格的原右端都满足
 
@@ -96,6 +96,7 @@ python -B forest_input.py
 python -B forest_input.py 5 12
 python -B family.py
 python -B lengths.py
+python -B four_five.py
 python -B three_six.py
 python -B five_four.py
 python -B eight.py
@@ -110,10 +111,11 @@ python -B search/rebuild.py --check
 python -B search/rebuild.py --free-boot Deep10x3 --check
 ~~~
 
+* [four_five.py](four_five.py) 验证 4×5 的四步延迟和每张表的 2,728 个字串实例。
 * [three_six.py](three_six.py) 验证 3×6 的 2,904 组规则及 200 个模运算实例。
 * [five_four.py](five_four.py) 检查 Wiki 的 5×4 及 2,084 组规则。[eight.py](eight.py) 核对 Wiki 的 8×3 及 4,159 组规则。[nine.py](nine.py) 逐格比较新旧 9×3，每表 4,069 组测试。
 * [verify.py](verify.py) 从每张转移表复核局部动作、实际启动和增宽证书。它还逐格检查每张森林表 4375 个小配置，定长二列表各 400 个，三列表各 1275 个，四列表各 3120 个，五列表各 6475 个。空带森林表逐格跑 60 轮，另对照原 Quad7 的 180 轮。定长空带列机逐格跑 8 轮，再用位串和数字串两套独立递推交叉核对到第 4096 轮。变长 4×6 另有 635 个小配置和 46 个收尾测试，逐格跑 10 轮，交叉核对到第 8192 轮。
-* [ordinals.py](ordinals.py) 独立读出树、剪枝、核对正规形与下标。核对 [records.tsv](records.tsv) 中 23 格的转移、参数、迭代次数和状态颜色覆盖。2×10 的符号 9 在巨大前缀以后才出现，该处另用[后期规则](two-state.zh-CN.md)核对。脚本还测试源过程的剪枝和列机的严格下降。
+* [ordinals.py](ordinals.py) 独立读出树、剪枝、核对正规形与下标。核对 [records.tsv](records.tsv) 中 24 格的转移、参数、迭代次数和状态颜色覆盖。2×10 的符号 9 在巨大前缀以后才出现，该处另用[后期规则](two-state.zh-CN.md)核对。脚本还测试源过程的剪枝和列机的严格下降。
 * [bounds.py](bounds.py) 检查上界序数、3×7 的第 131 轮和新旧停机时间比较。[forest_input.py](forest_input.py) 生成固定表的一元输入，无参数时逐格核对每种表的首轮和一、二顶点的短输入。
 * [family.py](family.py) 无参数时检查八个色数和多种列高。带参数时依次给出颜色数、列高、输入参数，输出转移与物理初态。`--compact` 统一取 $t+2$ 栏，最多增加一态。[lengths.py](lengths.py) 检查最短输入证明中的常数、前缀及上界序数。
 * [search/carry.py](search/carry.py) 搜索 6×4 的移动分隔零、过门和停机。

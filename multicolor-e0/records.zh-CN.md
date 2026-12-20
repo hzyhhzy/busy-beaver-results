@@ -1,8 +1,8 @@
-# 建议更新 Champions 的 23 个多色下界
+# 建议更新 Champions 的 24 个多色下界
 
 [构造总览](README.zh-CN.md) · [English](README.md) · [全部新旧转移串与公式](records.tsv) · [MediaWiki 草稿](records.mediawiki) · [有限核验](catalog.py)
 
-对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)（2026 年 12 月 19 日）。共 **13 格换表、3 格补行、1 格改一条转移、6 格保留原表**。本页比较的是已列下界。除明确列出的[运行时间比较](bounds.zh-CN.md)外，不能由此判定旧机实际停机更早。所有建议均待独立复核。
+对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)（2026 年 12 月 19 日）。共 **13 格换表、3 格补行、2 格各改一条转移、6 格保留原表**。本页比较的是已列下界。除明确列出的[运行时间比较](bounds.zh-CN.md)外，不能由此判定旧机实际停机更早。所有建议均待独立复核。
 
 每行都是从双向全零带、A 态、头在第 0 格出发，停机步计入总步数。用 [Wiki 的快速增长层级](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy)，函数上标表示迭代次数。例如 $f_{\omega^2}^{23}(10^{24})$ 是从 $10^{24}$ 开始连续应用 23 次 $f_{\omega^2}$。$\omega\uparrow\uparrow 5$ 即 $\omega^{\omega^{\omega^{\omega^\omega}}}$。旧值栏只列原不等式的右端，每格的新结论均可独立引用。
 
@@ -36,13 +36,16 @@
 
 12×3 的转移来自原仓库 [Tri12](../multicolor/tri/README.zh-CN.md)，本次保留了树的旁支。为方便比较，12×3 和 13×3 还分别满足较短的 $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ 和 $BB(13,3)>f_{\omega\uparrow\uparrow 10}(10^{24})$。13×3 使用单独的 13 态表，实际步数也超过 Tri12。
 
-## 1 格改动一条转移
+## 2 格各改动一条转移
 
 | 新下界 | 第 13111 版右端与原署名 | 转移表 | 证明 |
 |---|---|---|---|
 | $BB(9,3)>f_{\omega^2}(f_4(10^{24}))$ | $f_{\omega^2}(f_4(119))$ · ctpoyo and GPT 6.3 Astra | [Return9x3](Return9x3.txt) | [递推](nine.zh-CN.md) |
+| $BB(4,5)>f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))$ | $f_{\omega+6}(14)$ · ctpoyo and GPT 6.3 Astra | [Delay4x5](Delay4x5.txt) | [递推](four-five.zh-CN.md) |
 
-[Wiki 原表](Wiki9x3.txt) 和改表都满足上面的新下界。把 H 读 0 的动作从 1LA 改成 0RD，每次多走两步，且后续计算对齐。已证明 $f_{\omega^2}(f_4(10^{24}))<T(\mathrm{Wiki9x3})<T(\mathrm{Return9x3})$。引用时保留原作者和单边改动说明。
+**9×3。** [Wiki 原表](Wiki9x3.txt) 和改表都满足上面的新下界。把 H 读 0 的动作从 1LA 改成 0RD，每次多走两步，且后续计算对齐。已证明 $f_{\omega^2}(f_4(10^{24}))<T(\mathrm{Wiki9x3})<T(\mathrm{Return9x3})$。引用时保留原作者和单边改动说明。
+
+**4×5。** [Wiki 原表](Wiki4x5.txt) 和改表分别在第 74、78 步到达同一配置。A4 从 2LC 改为 4LC，后续再也不会用到它。停机带相同，改表实际多走四步。表中的提高来自对原表递推的估计。
 
 ## 6 格只更新下界与证明
 
@@ -61,7 +64,7 @@
 
 * **原仓库的机器。** [Tri12](../multicolor/tri/tri12.txt) 直接用于 12×3。[Quad7](../multicolor/quad/quad7.txt) 已给出 $BB(7,4)>f_{\omega\uparrow\uparrow 9}(10^{24})$，也超过第 13111 版。本次 7×4 直接列 Carry7x4。两次提高只算同一格。
 * **沿用原仓库的方法，重新构造转移表。** [固定列法](../bb13-20/records/columns.zh-CN.md) 用于 10×3、11×3、6×4、5×5、4×6、3×7、3×8、3×9。其中 4×6 通过奇偶恢复变长编码，3×7 用双格端标，3×8 交替扫描，3×9 合并定位与清尾。沿用[森林法](../multicolor/README.zh-CN.md)的有 13×3、7×4、8×4、4×7、4×8、4×9、3×10。7×4、8×4 使用移动分隔零。3×10 的队列清尾还参考了 ctpoyo 与 GPT 6.3 Astra 的 5×6 表。上述 15 张都是本次构造的表。
-* **基于他人已有转移。** 9×3 改一条边，另六格保持整张表。旧值栏的署名指该版 Wiki 的机器发现者。新下界的论证详见各行证明。
+* **基于他人已有转移。** 9×3 和 4×5 各改一条边，另六格保持整张表。旧值栏的署名指该版 Wiki 的机器发现者。新下界的论证详见各行证明。
 
 ## 同格的其他结果
 

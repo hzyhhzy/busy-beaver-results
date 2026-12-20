@@ -406,6 +406,7 @@ def records(labels):
         'Wiki8x3':r'f_{\omega\cdot 2+1}(f_7(10^{24}))',
         'Return9x3':r'f_{\omega^2}(f_4(10^{24}))',
         'Wiki5x4':r'f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))',
+        'Delay4x5':r'f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))',
         'Wiki3x6':r'f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)',
         'Wiki2x8':r'f_{\omega}(3\cdot(2\uparrow^5 4)/2+2)',
         'Wiki2x9':r'f_{\omega+1}(3\uparrow^4 6)',
@@ -413,7 +414,7 @@ def records(labels):
     }
     with (HERE/'records.tsv').open(encoding='utf-8',newline='') as f:
         rows=list(csv.DictReader(f,delimiter='\t'))
-    assert len(rows)==len({row['name'] for row in rows})==23
+    assert len(rows)==len({row['name'] for row in rows})==24
     seen=set()
     for row in rows:
         name=row['name']

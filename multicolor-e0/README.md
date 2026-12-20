@@ -2,7 +2,7 @@
 
 [Before and after, with original credits](records.zh-CN.md) · [All tables and formulas](records.tsv) · [MediaWiki draft](records.mediawiki) · [Proof of growth](growth.zh-CN.md) · [Runtime comparisons](bounds.zh-CN.md) · [Search](search/README.md)
 
-The 23 rows below are proposed updates to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111). Thirteen replace the listed table, three fill gaps, one changes a single transition, and six improve the bound for an unchanged table. The comparison is with the **published lower bounds**. A strict comparison of the running times requires a separate argument. The mathematical proofs and the finite checks await independent review.
+The 24 rows below are proposed updates to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111). Thirteen replace the listed table, three fill gaps, two change one transition each, and six improve the bound for an unchanged table. The comparison is with the **published lower bounds**. A strict comparison of the running times requires a separate argument. The mathematical proofs and the finite checks await independent review.
 
 Every machine starts in state A on an all-zero two-way tape. The first argument counts working states, the second includes the blank symbol, and the runtime includes the halting step. The [Wiki hierarchy](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) iterates the predecessor function $n$ times at argument $n$. Superscripts on functions mean composition. For instance $f_{\omega^2}^{23}(10^{24})$ applies $f_{\omega^2}$ 23 times. The ordinal tower $\omega\uparrow\uparrow 5$ is $\omega^{\omega^{\omega^{\omega^\omega}}}$.
 
@@ -34,13 +34,16 @@ Every machine starts in state A on an all-zero two-way tape. The first argument 
 
 [Tri12](../multicolor/tri/README.zh-CN.md) is unchanged from the earlier repository. Retaining side branches strengthens the estimate. Shorter bounds for comparison are $BB(12,3)>f_{\omega\uparrow\uparrow 8}(10^{24})$ and $BB(13,3)>f_{\omega\uparrow\uparrow 10}(10^{24})$.
 
-## One modified transition
+## Two variants with one changed transition each
 
 | Lower bound | Transition table | Proof |
 |---|---|---|
 | $BB(9,3)>f_{\omega^2}(f_4(10^{24}))$ | [Return9x3](Return9x3.txt) | [Recurrence](nine.zh-CN.md) |
+| $BB(4,5)>f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))$ | [Delay4x5](Delay4x5.txt) | [Recurrence](four-five.zh-CN.md) |
 
-The new bound also holds for the [original 9×3 machine](Wiki9x3.txt) by ctpoyo and GPT 6.3 Astra. Changing H0 from 1LA to 0RD adds exactly two steps per use. The two tables share the same recurrence.
+The 9×3 bound also holds for the [original 9×3 machine](Wiki9x3.txt) by ctpoyo and GPT 6.3 Astra. Changing H0 from 1LA to 0RD adds exactly two steps per use. The two tables share the same recurrence.
+
+The [original 4×5 machine](Wiki4x5.txt) and the variant reach the same configuration at steps 74 and 78 respectively. Changing A4 from 2LC to 4LC adds exactly four steps. Both machines satisfy the displayed bound and halt on the same tape.
 
 ## Stronger proofs for existing machines
 

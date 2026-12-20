@@ -33,9 +33,9 @@ $$
 
 ## 3 至 10 色图灵机
 
-[构造与复现](multicolor-e0/README.zh-CN.md) · **[23 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)
+[构造与复现](multicolor-e0/README.zh-CN.md) · **[24 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)
 
-对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)，以下 13 格更换转移表，3 格补行，9×3 只改一条转移。比较对象为该版公布的下界。停机和增长证明待独立复核。
+对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)，以下 13 格更换转移表，3 格补行，9×3 和 4×5 各改一条转移。比较对象为该版公布的下界。停机和增长证明待独立复核。
 
 | 空白带下界 | 转移表 | 证明 |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ $$
 | $BB(6,4)>f_{\omega^{11}}(10^{24})$ | [Column6x4](multicolor-e0/Column6x4.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
 | $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Carry7x4](multicolor-e0/Carry7x4.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 | $BB(8,4)>f_{\omega\uparrow\uparrow 59}(10^{24})$ | [Carry8x4](multicolor-e0/Carry8x4.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
+| $BB(4,5)>f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))$ | [Delay4x5](multicolor-e0/Delay4x5.txt) | [单边改动](multicolor-e0/four-five.zh-CN.md) |
 | $BB(5,5)>f_{\omega^{12}+\omega}(10^{24})$ | [Column5x5](multicolor-e0/Column5x5.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
 | $BB(4,6)>f_{\omega^{18}+\omega^3+1}(10^{24})$ | [Gap4x6](multicolor-e0/Gap4x6.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
 | $BB(3,7)>f_{\omega^2}^{23}(10^{24})$ | [Tail3x7](multicolor-e0/Tail3x7.txt) | [固定列](multicolor-e0/columns.zh-CN.md) |
@@ -57,7 +58,7 @@ $$
 | $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 | $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 
-[Tri12 和 Quad7](multicolor/README.zh-CN.md) 是原仓库的两台机器。这里加强了 Tri12 的证明，7×4 换用运行时间更长的 Carry7x4。9×3 由 ctpoyo 与 GPT 6.3 Astra 的原表改成，每次 H0 多用两步。上面的 9×3 下界也适用于原表。
+[Tri12 和 Quad7](multicolor/README.zh-CN.md) 是原仓库的两台机器。这里加强了 Tri12 的证明，7×4 换用运行时间更长的 Carry7x4。9×3 与 4×5 沿用 ctpoyo 与 GPT 6.3 Astra 的原表，各改一条转移。9×3 每次 H0 多走两步，4×5 总共多走四步。两项新下界对原表也成立。
 
 ### 保持原表的六个下界改进
 

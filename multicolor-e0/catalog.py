@@ -13,6 +13,10 @@ from verify import HERE, load
 SOURCE = 'https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/'
 WIKI = 'https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111'
 ADDITIONS = {'Tri12x3', 'Column11x3', 'Long3x10'}
+VARIANTS = {
+    'Return9x3': ('Wiki9x3', ('H', 0), (1, -1, 'A'), (0, 1, 'D')),
+    'Delay4x5': ('Wiki4x5', ('A', 4), (2, -1, 'C'), (4, -1, 'C')),
+}
 ORIGINALS = {'Wiki8x3', 'Wiki5x4', 'Wiki3x6', 'Wiki2x8', 'Wiki2x9', 'Wiki2x10'}
 
 
@@ -26,7 +30,7 @@ def read_rows():
 
 
 def check_tables(rows):
-    assert Counter(r['category'] for r in rows) == dict(replace=13, add=3, variant=1, proof=6)
+    assert Counter(r['category'] for r in rows) == dict(replace=13, add=3, variant=2, proof=6)
     assert len({(r['states'], r['colors']) for r in rows}) == len(rows)
     assert read('Tri12x3.txt') == read('../multicolor/tri/tri12.txt')
     assert read('Quad7x4.txt') == read('../multicolor/quad/quad7.txt')
@@ -41,7 +45,7 @@ def check_tables(rows):
         assert not re.search(r'\\theta|g\^|[A-Z]', row['bound_tex'])
         assert (cat == 'add') == (name in ADDITIONS)
         assert (cat == 'proof') == (name in ORIGINALS)
-        assert (cat == 'variant') == (name == 'Return9x3')
+        assert (cat == 'variant') == (name in VARIANTS)
         for key in ('wiki_bound_tex', 'wiki_machine', 'wiki_credit'):
             assert (row[key] == '-') == (cat == 'add')
         if cat == 'add':
@@ -56,12 +60,13 @@ def check_tables(rows):
             credit = 'roromachine14'
         assert row['wiki_credit'] == credit
         if cat == 'variant':
-            assert read('Wiki9x3.txt') == prev
-            old = load('Wiki9x3')
-            new = load('Return9x3')
+            origin, key, before, after = VARIANTS[name]
+            assert read(origin+'.txt') == prev
+            old = load(origin)
+            new = load(name)
             assert old.keys() == new.keys()
-            assert [edge for edge in old if old[edge] != new[edge]] == [('H', 0)]
-            assert old['H', 0] == (1, -1, 'A') and new['H', 0] == (0, 1, 'D')
+            assert [edge for edge in old if old[edge] != new[edge]] == [key]
+            assert old[key] == before and new[key] == after
 
 
 def wiki_draft(rows):
@@ -72,7 +77,8 @@ def wiki_draft(rows):
     for row in rows:
         cat, name, credit = row['category'], row['name'], row['wiki_credit']
         if cat == 'variant':
-            credit += ' (original), [' + SOURCE + 'nine.zh-CN.md H0 variant]'
+            q, sym = VARIANTS[name][1]
+            credit += f" (original), [{SOURCE}{row['proof']} {q}{sym} variant]"
         elif cat == 'add' and name == 'Tri12x3':
             credit = '[https://github.com/hzyhhzy/busy-beaver-results/tree/204f9722537af795bcc00ba078397cf4a4d5b2ee/multicolor/tri hzyhhzy, Tri12]'
         elif cat in ('replace', 'add'):

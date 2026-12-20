@@ -33,9 +33,9 @@ $$
 
 ## Machines with 3–10 symbols
 
-[Constructions and reproduction](multicolor-e0/README.md) · **[All 23 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)
+[Constructions and reproduction](multicolor-e0/README.md) · **[All 24 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)
 
-Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111), thirteen rows replace the listed table, three fill gaps, and 9×3 changes one transition. These comparisons concern the published lower bounds. The proofs await independent review.
+Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111), thirteen rows replace the listed table, three fill gaps, and 9×3 and 4×5 change one transition each. These comparisons concern the published lower bounds. The proofs await independent review.
 
 | Blank-tape lower bound | Machine | Proof |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?
 | $BB(6,4)>f_{\omega^{11}}(10^{24})$ | [Column6x4](multicolor-e0/Column6x4.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
 | $BB(7,4)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Carry7x4](multicolor-e0/Carry7x4.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 | $BB(8,4)>f_{\omega\uparrow\uparrow 59}(10^{24})$ | [Carry8x4](multicolor-e0/Carry8x4.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
+| $BB(4,5)>f_{\omega+5}^{14}(f_{\omega+4}^{13}(10^{24}))$ | [Delay4x5](multicolor-e0/Delay4x5.txt) | [One changed transition](multicolor-e0/four-five.zh-CN.md) |
 | $BB(5,5)>f_{\omega^{12}+\omega}(10^{24})$ | [Column5x5](multicolor-e0/Column5x5.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
 | $BB(4,6)>f_{\omega^{18}+\omega^3+1}(10^{24})$ | [Gap4x6](multicolor-e0/Gap4x6.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
 | $BB(3,7)>f_{\omega^2}^{23}(10^{24})$ | [Tail3x7](multicolor-e0/Tail3x7.txt) | [Columns](multicolor-e0/columns.zh-CN.md) |
@@ -57,7 +58,7 @@ Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?
 | $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 | $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 
-The earlier [Tri12 and Quad7](multicolor/README.md) remain available. Tri12 has a stronger proof, and Carry7x4 runs longer than Quad7. The 9×3 table adds two steps per H0 to the machine by ctpoyo and GPT 6.3 Astra. The same numerical bound holds for the original.
+The earlier [Tri12 and Quad7](multicolor/README.md) remain available. Tri12 has a stronger proof, and Carry7x4 runs longer than Quad7. The 9×3 and 4×5 machines are variants of tables by ctpoyo and GPT 6.3 Astra. They add two steps per H0 and four steps in total, respectively. The bounds also hold for the originals.
 
 ### Stronger bounds for six existing machines
 

@@ -17,7 +17,7 @@ VARIANTS = {
     'Return9x3': ('Wiki9x3', ('H', 0), (1, -1, 'A'), (0, 1, 'D')),
     'Delay4x5': ('Wiki4x5', ('A', 4), (2, -1, 'C'), (4, -1, 'C')),
 }
-ORIGINALS = {'Wiki8x3', 'Wiki5x4', 'Wiki3x6', 'Wiki2x8', 'Wiki2x9', 'Wiki2x10'}
+ORIGINALS = {'Wiki7x3', 'Wiki8x3', 'Wiki5x4', 'Wiki3x6', 'Wiki2x8', 'Wiki2x9', 'Wiki2x10'}
 
 
 def read(name):
@@ -30,7 +30,7 @@ def read_rows():
 
 
 def check_tables(rows):
-    assert Counter(r['category'] for r in rows) == dict(replace=13, add=3, variant=2, proof=6)
+    assert Counter(r['category'] for r in rows) == dict(replace=13, add=3, variant=2, proof=7)
     assert len({(r['states'], r['colors']) for r in rows}) == len(rows)
     assert read('Tri12x3.txt') == read('../multicolor/tri/tri12.txt')
     assert read('Quad7x4.txt') == read('../multicolor/quad/quad7.txt')

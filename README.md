@@ -33,7 +33,7 @@ $$
 
 ## Machines with 3–10 symbols
 
-[Constructions and reproduction](multicolor-e0/README.md) · **[All 24 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)
+[Constructions and reproduction](multicolor-e0/README.md) · **[All 25 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)
 
 Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111), thirteen rows replace the listed table, three fill gaps, and 9×3 and 4×5 change one transition each. These comparisons concern the published lower bounds. The proofs await independent review.
 
@@ -58,14 +58,15 @@ Relative to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?
 | $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 | $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [Forest](multicolor-e0/forest.zh-CN.md) |
 
-The earlier [Tri12 and Quad7](multicolor/README.md) remain available. Tri12 has a stronger proof, and Carry7x4 runs longer than Quad7. The 9×3 and 4×5 machines are variants of tables by ctpoyo and GPT 6.3 Astra. They add two steps per H0 and four steps in total, respectively. The bounds also hold for the originals.
+The earlier [Tri12 and Quad7](multicolor/README.md) remain available. Tri12 has a stronger proof, and Carry7x4 runs longer than Quad7. The 9×3 and 4×5 machines are variants of tables by ctpoyo and GPT 6.3 Astra. They add two steps per H0 and four steps in total, respectively. The bounds also hold for the originals. See [alternate starts](multicolor-e0/starts.zh-CN.md).
 
-### Stronger bounds for six existing machines
+### Stronger bounds for seven existing machines
 
-The 2×8 and 2×9 machines are credited to ctpoyo and GPT Astra. The other four are credited to ctpoyo and GPT 6.3 Astra.
+The 2×8 and 2×9 machines are credited to ctpoyo and GPT Astra. The other five are credited to ctpoyo and GPT 6.3 Astra.
 
 | Blank-tape lower bound | Machine | Proof |
 | --- | --- | --- |
+| $BB(7,3)>f_{\omega+2}(f_{\omega+1}(f_{\omega}(f_5^4(10^{24}))))$ | [Wiki7x3](multicolor-e0/Wiki7x3.txt) | [Recurrence](multicolor-e0/seven.zh-CN.md) |
 | $BB(8,3)>f_{\omega\cdot 2+1}(f_7(10^{24}))$ | [Wiki8x3](multicolor-e0/Wiki8x3.txt) | [Recurrence](multicolor-e0/eight.zh-CN.md) |
 | $BB(5,4)>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))$ | [Wiki5x4](multicolor-e0/Wiki5x4.txt) | [Recurrence](multicolor-e0/five-four.zh-CN.md) |
 | $BB(3,6)>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)$ | [Wiki3x6](multicolor-e0/Wiki3x6.txt) | [Recurrence](multicolor-e0/three-six.zh-CN.md) |

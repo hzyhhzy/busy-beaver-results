@@ -3,6 +3,12 @@
 {| class="wikitable"
 ! Domain !! Runtime !! Champions !! Discovered by !! Verification
 |-
+| BB(7,3)
+| <math>>f_{\omega+2}(f_{\omega+1}(f_{\omega}(f_5^4(10^{24}))))</math>
+| <code>1LE1LA1LG_2RB0LD1RC_2LB1RF1RC_0LB2LD1RD_0LC2LE2LE_0LA2LG0LE_1RZ0LG2LA</code>
+| ctpoyo and GPT 6.3 Astra
+| [https://github.com/hzyhhzy/busy-beaver-results/blob/codex/multicolor-e0/multicolor-e0/seven.zh-CN.md Stronger bound]. Not independently verified.
+|-
 | BB(8,3)
 | <math>>f_{\omega\cdot 2+1}(f_7(10^{24}))</math>
 | <code>2LE2LH2RA_1LD2RG2LB_0RG1RC2RA_1LH1RD0LG_0LB1LE1LF_1RB1RZ1LE_0LF1LH2RG_0RC2LH1LB</code>

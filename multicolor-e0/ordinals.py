@@ -403,6 +403,7 @@ def records(labels):
     # Compare every displayed lower bound to the calculated ordinal or to
     # the conclusion of the corresponding independent small-machine proof.
     special = {
+        'Wiki7x3':r'f_{\omega+2}(f_{\omega+1}(f_{\omega}(f_5^4(10^{24}))))',
         'Wiki8x3':r'f_{\omega\cdot 2+1}(f_7(10^{24}))',
         'Return9x3':r'f_{\omega^2}(f_4(10^{24}))',
         'Wiki5x4':r'f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))',
@@ -414,7 +415,7 @@ def records(labels):
     }
     with (HERE/'records.tsv').open(encoding='utf-8',newline='') as f:
         rows=list(csv.DictReader(f,delimiter='\t'))
-    assert len(rows)==len({row['name'] for row in rows})==24
+    assert len(rows)==len({row['name'] for row in rows})==25
     seen=set()
     for row in rows:
         name=row['name']

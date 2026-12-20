@@ -2,7 +2,7 @@
 
 [Before and after, with original credits](records.zh-CN.md) · [All tables and formulas](records.tsv) · [MediaWiki draft](records.mediawiki) · [Proof of growth](growth.zh-CN.md) · [Runtime comparisons](bounds.zh-CN.md) · [Search](search/README.md)
 
-The 24 rows below are proposed updates to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111). Thirteen replace the listed table, three fill gaps, two change one transition each, and six improve the bound for an unchanged table. The comparison is with the **published lower bounds**. A strict comparison of the running times requires a separate argument. The mathematical proofs and the finite checks await independent review.
+The 25 rows below are proposed updates to [Champions revision 13111](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111). Thirteen replace the listed table, three fill gaps, two change one transition each, and seven improve the bound for an unchanged table. The comparison is with the **published lower bounds**. A strict comparison of the running times requires a separate argument. The mathematical proofs and the finite checks await independent review.
 
 Every machine starts in state A on an all-zero two-way tape. The first argument counts working states, the second includes the blank symbol, and the runtime includes the halting step. The [Wiki hierarchy](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) iterates the predecessor function $n$ times at argument $n$. Superscripts on functions mean composition. For instance $f_{\omega^2}^{23}(10^{24})$ applies $f_{\omega^2}$ 23 times. The ordinal tower $\omega\uparrow\uparrow 5$ is $\omega^{\omega^{\omega^{\omega^\omega}}}$.
 
@@ -49,6 +49,7 @@ The [original 4×5 machine](Wiki4x5.txt) and the variant reach the same configur
 
 | Lower bound | Transition table | Proof |
 |---|---|---|
+| $BB(7,3)>f_{\omega+2}(f_{\omega+1}(f_{\omega}(f_5^4(10^{24}))))$ | [Wiki7x3](Wiki7x3.txt) | [Recurrence](seven.zh-CN.md) |
 | $BB(8,3)>f_{\omega\cdot 2+1}(f_7(10^{24}))$ | [Wiki8x3](Wiki8x3.txt) | [Recurrence](eight.zh-CN.md) |
 | $BB(5,4)>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))$ | [Wiki5x4](Wiki5x4.txt) | [Recurrence](five-four.zh-CN.md) |
 | $BB(3,6)>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)$ | [Wiki3x6](Wiki3x6.txt) | [Recurrence](three-six.zh-CN.md) |
@@ -56,7 +57,7 @@ The [original 4×5 machine](Wiki4x5.txt) and the variant reach the same configur
 | $BB(2,9)>f_{\omega+1}(3\uparrow^4 6)$ | [Wiki2x9](Wiki2x9.txt) | [Recurrence](two-state.zh-CN.md) |
 | $BB(2,10)>f_{\omega+1}^{2}(3\uparrow^4 6)$ | [Wiki2x10](Wiki2x10.txt) | [Recurrence](two-state.zh-CN.md) |
 
-The original 2×8 and 2×9 tables are credited to ctpoyo and GPT Astra, the other four to ctpoyo and GPT 6.3 Astra. No transition changes in these six rows.
+The original 2×8 and 2×9 tables are credited to ctpoyo and GPT Astra, the other five to ctpoyo and GPT 6.3 Astra. No transition changes in these seven rows. [Alternate starts](starts.zh-CN.md) add one step to 7×3 and two further steps to the modified 9×3.
 
 ## Construction and verification
 

@@ -33,7 +33,7 @@ $$
 
 ## 3 至 10 色图灵机
 
-[构造与复现](multicolor-e0/README.zh-CN.md) · **[24 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)
+[构造与复现](multicolor-e0/README.zh-CN.md) · **[25 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)
 
 对照 [Champions 第 13111 版](https://wiki.bbchallenge.org/w/index.php?title=Champions&oldid=13111)，以下 13 格更换转移表，3 格补行，9×3 和 4×5 各改一条转移。比较对象为该版公布的下界。停机和增长证明待独立复核。
 
@@ -58,14 +58,15 @@ $$
 | $BB(4,9)>f_{\omega\uparrow\uparrow 20}(10^{24})$ | [Forest4x9](multicolor-e0/Forest4x9.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 | $BB(3,10)>f_{\omega\uparrow\uparrow 23}(10^{24})$ | [Long3x10](multicolor-e0/Long3x10.txt) | [森林](multicolor-e0/forest.zh-CN.md) |
 
-[Tri12 和 Quad7](multicolor/README.zh-CN.md) 是原仓库的两台机器。这里加强了 Tri12 的证明，7×4 换用运行时间更长的 Carry7x4。9×3 与 4×5 沿用 ctpoyo 与 GPT 6.3 Astra 的原表，各改一条转移。9×3 每次 H0 多走两步，4×5 总共多走四步。两项新下界对原表也成立。
+[Tri12 和 Quad7](multicolor/README.zh-CN.md) 是原仓库的两台机器。这里加强了 Tri12 的证明，7×4 换用运行时间更长的 Carry7x4。9×3 与 4×5 沿用 ctpoyo 与 GPT 6.3 Astra 的原表，各改一条转移。9×3 每次 H0 多走两步，4×5 总共多走四步。两项新下界对原表也成立。另见[换起点与启动前缀](multicolor-e0/starts.zh-CN.md)。
 
-### 保持原表的六个下界改进
+### 保持原表的七个下界改进
 
-2×8、2×9 的机器归于 ctpoyo 与 GPT Astra，另四台归于 ctpoyo 与 GPT 6.3 Astra。
+2×8、2×9 的机器归于 ctpoyo 与 GPT Astra，另五台归于 ctpoyo 与 GPT 6.3 Astra。
 
 | 空白带下界 | 转移表 | 证明 |
 | --- | --- | --- |
+| $BB(7,3)>f_{\omega+2}(f_{\omega+1}(f_{\omega}(f_5^4(10^{24}))))$ | [Wiki7x3](multicolor-e0/Wiki7x3.txt) | [分层递推](multicolor-e0/seven.zh-CN.md) |
 | $BB(8,3)>f_{\omega\cdot 2+1}(f_7(10^{24}))$ | [Wiki8x3](multicolor-e0/Wiki8x3.txt) | [分层递推](multicolor-e0/eight.zh-CN.md) |
 | $BB(5,4)>f_{\omega\cdot 2}(f_{\omega+1}(f_8^4(10^{24})))$ | [Wiki5x4](multicolor-e0/Wiki5x4.txt) | [分层递推](multicolor-e0/five-four.zh-CN.md) |
 | $BB(3,6)>f_{\omega+1}^{(2\uparrow\uparrow 65537)+1}(2^{(2\uparrow\uparrow 65537)-1}-3)$ | [Wiki3x6](multicolor-e0/Wiki3x6.txt) | [分层递推](multicolor-e0/three-six.zh-CN.md) |

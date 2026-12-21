@@ -35,6 +35,8 @@ $$
 
 在 I3 假设下，达到 $J_{13}(\gamma_{16})$ 指标以上的空带构造，按 3 至 10 色依次用了 **9、7、5、5、4、4、3、3 态**。若要求已证端点至少为 $q(5)$，依次用了 **11、8、6、5、4、4、4、3 态**。这些是目前收录的最少状态数。4 色的两台 7 态机尚未排出先后。
 
+在 I3 下，5 态 6 色与 4 态 7 色的首次成功阶相同，3 态 10 色更高，4 态 8 色最高。这四台的首次成功阶[都严格介于 $q(16)$ 与 $q(17)$ 之间](multicolor-laver/ordered/q16-q17.zh-CN.md)。
+
 [逐色端点、证明和转移表](multicolor-laver/README.zh-CN.md) · [全部 61 台多色机](multicolor-laver/machines.tsv) · [三倍宽度的判据](multicolor-laver/ordered/triple-criterion.zh-CN.md) · [有限核验](multicolor-laver/verify.py)
 
 ## 3 至 10 色图灵机

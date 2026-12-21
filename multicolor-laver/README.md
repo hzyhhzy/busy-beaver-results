@@ -24,7 +24,7 @@ Under I3, all endpoints in the table exist. Each program starts in A on a two-wa
 
 * **Four symbols.** The ordinary program first succeeds at $q(6,q(6,3))$. The [triple-width program](ordered/triple.zh-CN.md) cannot succeed at $q(5,3)$. If it succeeds before the ordinary program, $n-q(5,3)$ must be odd and both [remaining cell conditions](ordered/triple-criterion.zh-CN.md#仍可能提前停机的阶) must hold. Its exact order remains open.
 * **Five symbols.** The only five-state candidate here has a proved interval. A [six-state program](ordered/mixed.zh-CN.md) reaches $q(5,q(6,3))$.
-* **Eight and ten symbols.** The minimum expressions are exact. [The tail comparison](ordered/lower.zh-CN.md) puts the eight-symbol endpoint strictly above the ten-symbol one, which in turn exceeds the six- and seven-symbol endpoint.
+* **Six, seven, eight and ten symbols.** Under I3, the first successful orders of these four programs [lie strictly between $q(16)$ and $q(17)$](ordered/q16-q17.zh-CN.md). The six- and seven-symbol programs both reach $q(5,q(6,3))$. The ten-symbol order is strictly higher, and the eight-symbol order is higher still. All four runtimes exceed $q(16)$. The upper bound $q(17)$ applies only to table orders.
 * **Two symbols.** [Goucher and GPT Astra](https://github.com/apgoucher/wa0_beeper/blob/master/q5/README.md) obtained $BB(24)>q(5)$. The [local search](binary/README.zh-CN.md) found no qualifying 23-state program. The [weaker 24-state variant](binary/row6.zh-CN.md) is included separately.
 
 ## Requiring at least $q(5)$

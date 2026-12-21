@@ -35,6 +35,8 @@ $$
 
 Under I3, the smallest blank-tape programs in this collection exceeding the index of $J_{13}(\gamma_{16})$ use **9, 7, 5, 5, 4, 4, 3, 3 states** for 3 through 10 symbols. Requiring a proved endpoint at least $q(5)$ gives **11, 8, 6, 5, 4, 4, 4, 3 states**. The relative strength of the two 7-state, 4-symbol programs remains open.
 
+Under I3, the 5-state 6-symbol and 4-state 7-symbol machines first succeed at the same table order. The 3-state 10-symbol machine first succeeds at a higher order, followed by the 4-state 8-symbol machine. [All four orders lie strictly between $q(16)$ and $q(17)$](multicolor-laver/ordered/q16-q17.zh-CN.md).
+
 [Endpoints, proofs and machines](multicolor-laver/README.md) · [All 61 multicolor programs](multicolor-laver/machines.tsv) · [Triple-width criterion](multicolor-laver/ordered/triple-criterion.zh-CN.md) · [Finite checks](multicolor-laver/verify.py)
 
 ## Machines with 3–10 symbols

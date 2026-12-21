@@ -76,7 +76,7 @@ def main():
         assert listed <= names, sorted(listed - names)
     for script in sorted((ROOT / 'alternatives').glob('*.py')):
         check_script(script.relative_to(ROOT), args.verbose)
-    for script in ['binary/row6.py', 'binary/windows.py']:
+    for script in ['ordered/q16_q17.py', 'binary/row6.py', 'binary/windows.py']:
         check_script(script, args.verbose)
 
     lines, expected = expected_replays()

@@ -31,6 +31,12 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
+## 3 至 10 色的 Laver 表下界
+
+在 I3 假设下，达到 $J_{13}(\gamma_{16})$ 指标以上的空带构造，按 3 至 10 色依次用了 **9、7、5、5、4、4、3、3 态**。若要求已证端点至少为 $q(5)$，依次用了 **11、8、6、5、4、4、4、3 态**。这些是目前收录的最少状态数。4 色的两台 7 态机尚未排出先后。
+
+[逐色端点、证明和转移表](multicolor-laver/README.zh-CN.md) · [全部 61 台多色机](multicolor-laver/machines.tsv) · [三倍宽度的判据](multicolor-laver/ordered/triple-criterion.zh-CN.md) · [有限核验](multicolor-laver/verify.py)
+
 ## 3 至 10 色图灵机
 
 [构造与复现](multicolor-e0/README.zh-CN.md) · **[25 格新旧下界及来源](multicolor-e0/records.zh-CN.md)** · [转移串与公式](multicolor-e0/records.tsv) · [逐格上界](multicolor-e0/bounds.zh-CN.md)

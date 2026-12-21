@@ -31,6 +31,12 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
+## Laver-table bounds with 3–10 symbols
+
+Under I3, the smallest blank-tape programs in this collection exceeding the index of $J_{13}(\gamma_{16})$ use **9, 7, 5, 5, 4, 4, 3, 3 states** for 3 through 10 symbols. Requiring a proved endpoint at least $q(5)$ gives **11, 8, 6, 5, 4, 4, 4, 3 states**. The relative strength of the two 7-state, 4-symbol programs remains open.
+
+[Endpoints, proofs and machines](multicolor-laver/README.md) · [All 61 multicolor programs](multicolor-laver/machines.tsv) · [Triple-width criterion](multicolor-laver/ordered/triple-criterion.zh-CN.md) · [Finite checks](multicolor-laver/verify.py)
+
 ## Machines with 3–10 symbols
 
 [Constructions and reproduction](multicolor-e0/README.md) · **[All 25 comparisons and credits](multicolor-e0/records.zh-CN.md)** · [Tables and formulas](multicolor-e0/records.tsv) · [Runtime bounds](multicolor-e0/bounds.zh-CN.md)

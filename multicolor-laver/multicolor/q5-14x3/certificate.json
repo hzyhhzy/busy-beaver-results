@@ -1,0 +1,64 @@
+{
+  "states": 14,
+  "symbols": 3,
+  "blank_trials": [
+    [
+      12,
+      250,
+      -8
+    ],
+    [
+      24,
+      2459,
+      -27
+    ],
+    [
+      48,
+      14356,
+      -70
+    ]
+  ],
+  "roles": {
+    "pop": 12,
+    "row": 4,
+    "seed": 6,
+    "begin": 1,
+    "take": 13,
+    "middle": 10,
+    "cutend": 5,
+    "left": 6,
+    "source": 7,
+    "append": 2,
+    "right": 3,
+    "return": 1,
+    "next": 11,
+    "seek": 2,
+    "back": 3,
+    "reset": 12,
+    "finish": 5,
+    "last": 9,
+    "restore": 14,
+    "kill": 8,
+    "wipe": 9
+  },
+  "inks": {
+    "pending": 2,
+    "sep": 1,
+    "m": 2,
+    "a": 1,
+    "v": 1,
+    "base": 0,
+    "al": 1,
+    "sl": 2,
+    "seam": 2,
+    "cut": 1,
+    "tr": 1,
+    "cr": 0,
+    "G": 2,
+    "M": 0,
+    "bg": 1,
+    "U": 1,
+    "F": 0
+  },
+  "unused": []
+}

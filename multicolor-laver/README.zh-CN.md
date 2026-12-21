@@ -23,8 +23,8 @@
 假设 I3 时所有列出的端点存在，停机步数严格大于相应的 $n$，因此可直接把精确表阶或区间左端写作 $BB(m,k)$ 的严格下界。表里的数都表示试验阶数，实际运行步数另有更高的下界，见各机证明。空带与转移规则本身不依赖大基数假设。$q(13,17)-1$ 正是 $J_{13}(\gamma_{16})$ 的指标，且 $q(6,3)-1>q(13,17)-1$，参见[临界点比较](https://github.com/hzyhhzy/laver-table-results/tree/main/endpoints)和[表阶与指标的换算](https://github.com/hzyhhzy/laver-table-results/tree/main/busy-beaver)。
 
 * **4 色。** [普通表机](ordered/turn.zh-CN.md)首次成功恰在 $q(6,q(6,3))$。[三倍宽度机](ordered/triple.zh-CN.md)已经排除 $q(5,3)$ 本身。若它早于普通表机停机，则 $n-q(5,3)$ 必为奇数，且要同时满足[文末的两个表项等式](ordered/triple-criterion.zh-CN.md#仍可能提前停机的阶)。是否早于、等于或晚于普通表机仍未决定。
-* **5 色。** 5 态只有一台完整候选。区间来自普通表投影和末八行的计算，具体首次成功阶未定。
-* **6、7、8、10 色。** 在 I3 下，表中这四台的首次成功阶[都在开区间 $(q(16),q(17))$ 内](ordered/q16-q17.zh-CN.md)。6 色与 7 色同为 $q(5,q(6,3))$，10 色严格更高，8 色又严格高于 10 色。四台的停机步数都超过 $q(16)$，上界 $q(17)$ 仅针对表阶。
+* **5 色。** [5 态机](ordered/solo.zh-CN.md)试验宽度 $3\cdot 2^n$。首次成功的 $n$ 仍未确定。即使取区间左端，运行步数也严格超过 $q(6,3)$。
+* **6、7、8、10 色。** [一个 4-huge 基数足以推出这四台都停机且运行步数超过 $q(16)$](ordered/four-huge.zh-CN.md)。在 I3 下，首次成功阶[都在开区间 $(q(16),q(17))$ 内](ordered/q16-q17.zh-CN.md)。6 色与 7 色同为 $q(5,q(6,3))$，10 色严格更高，8 色又严格高于 10 色。上界 $q(17)$ 仅针对表阶。
 * **二色。** [Goucher 和 GPT Astra 的 24 态机](https://github.com/apgoucher/wa0_beeper/blob/master/q5/README.md)给出 $BB(24)>q(5)$。[本次局部搜索](binary/README.zh-CN.md)没有找到符合要求的 23 态整机。另附[较弱的 24 态变体](binary/row6.zh-CN.md)，不计入多色目录。
 
 ## 如果要求表阶至少达到 $q(5)$

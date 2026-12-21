@@ -1,4 +1,4 @@
-"""Finite inputs for q16-q17.zh-CN.md. Only A_20 is needed."""
+"""Finite inputs for q16-q17.zh-CN.md and four-huge.zh-CN.md."""
 from array import array
 
 
@@ -46,6 +46,11 @@ def main():
     assert product(3840, 15) == 3855
     assert product(3855, 256) == 0
     assert product(3840, 32768) == 524288
+
+    # The 4-huge proof uses a second comparison below gamma_16.
+    assert product(1, 16) == 0
+    assert product(14, 3) % (1 << 16) == 255
+    assert f(255, 7) == 15
 
     # Upper comparison via (j applied to J_2) applied to j.
     assert product(1, 2) == 12

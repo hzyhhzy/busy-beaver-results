@@ -1,0 +1,113 @@
+wikiten
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+manifest 3ee586d590bb4391e04d170f73505c387473adca21135fdf191ea6119e53e3d8 770 sources
+kernel log SHA256 8a3523e74e06c3385064620d1b6f3972713f2f4135ef240bc96edd29ced40f93
+The displayed elapsed times are from the final invocation, which may reuse earlier modules.
+assumptions 192
+coqchk exit 0 seconds 3699.58
+PASS 770 sources 192 closed checks ['Clock.WikiTen'] seconds 3715.22
+
+Kernel excerpt
+  checking cst:Clock.Direct.ten
+  checking cst:Clock.Extend.ten
+  checking cst:Clock.Miles.ten
+  checking cst:Clock.Crown.ten
+  checking cst:Clock.Peak.ten
+  checking cst:Clock.RateTop.ten
+  checking cst:Clock.WikiTen.ten
+Modules were successfully checked
+
+b19027 (Five/Tables.v) 1RB1RG_1RC0LB_1LD1LB_1RE0LC_0RI0RF_0RG1RH_1RA1RF_1RE0RA_0RJ1LC_0LC1RZ
+premium (Clock/Transport.v) 1RB0LE_0RC0RF_0RD1LE_0LE1RZ_1LA1LI_0RG1RJ_1RH1RF_1RI1RG_1RE0LI_1RB0RH
+longer (Clock/Transport.v) 1RB0RJ_0RC0RF_0RD1LE_0LE1RZ_1LA1LI_0RG1RA_1RH1RF_1RI1RG_1RE0LI_1RI1LD
+extra (Clock/Extra.v) 1RB0RH_0RC0RF_0RD1LE_0LE1RJ_1LA1LI_0RG1RA_1RH1RF_1RI1LD_1RE0LI_1RZ1RG
+extra4103 (Five/TwinTables.v) 1RB1RG_1RC0LB_1LD1LB_1RE0LC_0RI0RF_0RG1RH_1RA1RF_1RE0RA_0RJ1LD_0LC1RZ
+highest (Clock/Crown.v) 1RB0RH_0RC0RF_0RD0RA_0LE1RJ_1LA1LI_0RG1RA_1RH1RF_1RI1LD_1RE0LI_1RZ1RG
+
+ten
+     : exists t s a z u : nat,
+         run_Z b19027 t s /\
+         run_Z extra4103 a z /\
+         run_Z Crown.highest u (z + 7) /\
+         D8 < s /\
+         s < t /\
+         t < z /\
+         z < a /\
+         z + 7 < u /\
+         4 * D7 <= threshold /\
+         diagonal threshold < z /\
+         (forall k : nat, 2 * k <= threshold -> Nat.iter k omega t < z) /\
+         7 * a + 3121 +
+         180 *
+         (D7 *
+          Init.Nat.of_num_uint
+            (Number.UIntDecimal
+               (Decimal.D1
+                  (Decimal.D2
+                     (Decimal.D4 (Decimal.D2 (Decimal.D7 Decimal.Nil))))))) <=
+         6 * u
+Closed under the global context
+
+Clock.WikiTen without profiling records
+File ".\Clock/WikiTen.v", line 3, characters 0-47:
+Warning: Notation "_ =~=> _" was already used.
+[notation-overridden,parsing,default]
+File ".\Clock/WikiTen.v", line 3, characters 0-47:
+Warning: Notation "_ <{{{ _ }}} _" was already used.
+[notation-overridden,parsing,default]
+File ".\Clock/WikiTen.v", line 3, characters 0-47:
+Warning: Notation "_ {{{ _ }}}> _" was already used.
+[notation-overridden,parsing,default]
+Closed under the global context
+File ".\Clock/WikiTen.v", line 82, characters 0-286:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Init.Nat.of_num_uint. [abstract-large-number,numbers,default]
+D2 = diagonal (diagonal 362)
+     : nat
+wide_seed = fun x : nat => Nat.iter 568 omega x
+     : nat -> nat
+
+Arguments wide_seed x%nat_scope
+threshold = Nat.iter 5 diagonal (wide_seed D2)
+     : nat
+diagonal = fun x : nat => Nat.iter x omega x
+     : nat -> nat
+
+Arguments diagonal x%nat_scope
+omega = fun x : nat => fin_fgh x x
+     : nat -> nat
+
+Arguments omega x%nat_scope
+fin_fgh =
+fix fin_fgh (k n : nat) {struct k} : nat :=
+  match k with
+  | 0 => S n
+  | S k' => Nat.iter n (fin_fgh k') n
+  end
+     : nat -> nat -> nat
+
+Arguments fin_fgh (k n)%nat_scope
+ten
+     : exists t s a z u : nat,
+         run_Z b19027 t s /\
+         run_Z extra4103 a z /\
+         run_Z Crown.highest u (z + 7) /\
+         D8 < s /\
+         s < t /\
+         t < z /\
+         z < a /\
+         z + 7 < u /\
+         4 * D7 <= threshold /\
+         diagonal threshold < z /\
+         (forall k : nat, 2 * k <= threshold -> Nat.iter k omega t < z) /\
+         7 * a + 3121 +
+         180 *
+         (D7 *
+          Init.Nat.of_num_uint
+            (Number.UIntDecimal
+               (Decimal.D1
+                  (Decimal.D2
+                     (Decimal.D4 (Decimal.D2 (Decimal.D7 Decimal.Nil))))))) <=
+         6 * u
+Closed under the global context

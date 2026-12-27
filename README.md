@@ -16,12 +16,17 @@
 | $BB(17)>f_{\omega^{\omega^{13}}}(10^{10})$ | [Column17](bb13-20/records/column17.txt) | [Three columns](bb13-20/records/columns.zh-CN.md) |
 | $BB(16)>f_{\omega^{\omega^9}\cdot 2}^{2}(10^{16})$ | [Boreal16](bb13-20/fir/boreal16.txt) | [Longer three-column seed](bb13-20/fir/bounds.zh-CN.md) |
 | $BB(15)>f_{\omega^{\omega^2}}(10^{12})$ | [Dawn15](bb13-20/worm/dawn15.txt) | [Three-column worm](bb13-20/worm/dawn_bounds.zh-CN.md) |
-| $BB(14)>f_{\omega+4}(8)$ | [Delay14](bb13-20/records/delay14.txt) | [Two extra steps per matching block](bb13-20/records/nine14.zh-CN.md) |
-| $BB(13)>f_{\omega+3}(21)$ | [Stack13](bb13-20/records/stack13.txt) | [21 rounds, up from 19](bb13-20/records/stack13.zh-CN.md) |
+| $BB(14)>f_{\omega\cdot3}(100)$ | [Chime14](bb7-14/machines/Chime14.txt) | [Two-stage recursion](bb7-14/README.md) |
+| $BB(13)>f_{\omega\cdot2+2}(4)$ | [Cord13](bb7-14/machines/Cord13.txt) | [Four batches](bb7-14/README.md) |
+| $BB(12)>f_{\omega\cdot2+1}(6)$ | [Thread12](bb7-14/machines/Thread12.txt) | [Six restarts](bb7-14/README.md) |
+| $BB(11)>f_{\omega+2}^{2}(f_{\omega+1}(f_\omega(5)))$ | [Ember-G](bb7-14/machines/Ember-G.txt) · [Ember-J](bb7-14/machines/Ember-J.txt) | [Three-phase scan](bb7-14/README.md) |
+| $BB(10)>f_{\omega+1}^{8}(362)$ | [X-0RD](bb7-14/machines/X-0RD.txt) | [Recursive branch](bb7-14/README.md) |
 | Under I3, $BB(25)>q(6,3)$ | [25-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Row 6 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.md) |
 | Under I3, $BB(26)>q(17,5)$ | [26-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Row 17 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.md) |
 
 The $BB(208)$ bound uses no large cardinal axiom. $Z_\omega$ is the union of arithmetic at all finite orders, and $\mathrm{PTO}$ denotes the proof-theoretic ordinal. At successors use $F_{\alpha+1}(n)=F_\alpha^{[n]}(n)$. Lean verifies the blank-tape computation, the 255 iterations and the embedding of $Z_\omega$-provable well-orders. [The paper](bb208/hierarchy.md) supplies the ordinal upper bound. [Main theorems](bb208/lean/BB208.lean) · [Finite checks](bb208/verify.py)
+
+The [7–14 state comparison](bb7-14/README.md) includes the new 10–14 state tables and Coq replay instructions. The index gives simplified bounds. The earlier Stack13 and Delay14 remain available below.
 
 The [13–20 state comparisons](bb13-20/README.md) give eight binary machines, proofs and [finite checks](bb13-20/verify.py). Each runs longer on the blank tape than the [corresponding machine](bb13-20/records/wiki.txt) in [Champions](https://wiki.bbchallenge.org/wiki/Champions#2-Symbol_TMs) revision 13076. The 14-state improvement preserves the final tape. These eight rows use the [Wiki](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) convention of $n$ iterations for $f$. $\omega\uparrow\uparrow k$ is a right-associated tower of $k$ copies of $\omega$. See [conversion and runtime intervals](bb13-20/intervals.zh-CN.md). The [12-state note](bb13-20/records/eight12.zh-CN.md) analyzes the reference only.
 

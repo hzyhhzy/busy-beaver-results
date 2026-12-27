@@ -1,0 +1,93 @@
+cord
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+manifest bc002eac601955676e21f68eea4fb0c74e3470b996832a82286577bb9f53bf9e 162 sources
+kernel log SHA256 b62b3f87b980e4d8230b5e8f1c62d2635f5a6ff82808c4e989f8bffbfe290c9f
+The displayed elapsed times are from the final invocation, which may reuse earlier modules.
+assumptions 425
+coqchk exit 0 seconds 21.16
+PASS 162 sources 425 closed checks ['Cord.Results'] seconds 22.62
+
+Kernel excerpt
+  checking cst:Cord.Results.cord
+Modules were successfully checked
+
+reference (Twelve/Old.v) 1RG0LH_1RI1RC_0LD1LA_0RE1LD_1RZ1RF_0LL0RG_1RB1RG_1LA1LH_1RK0LJ_1RL1LI_0LL0RD_0LH1LK
+Surge-R (Higher/Surge.v) 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0RK0LE_1RK0RL_1RZ1LE
+Surge-L (Higher/Surge.v) 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0LK0LE_1RK0RL_1RZ1LE
+Helix12 normal (Helix/Tables.v, start A) 1LB0LC_1RD1LE_0RF0RC_1LD1LG_1RH0LI_1RZ1RA_0LJ0LG_0RK0RB_0LE0LE_1RL0LH_1RK1RB_1RJ1LA
+Helix12 work (Helix/Tables.v, start J) 1RB1LC_1LB1LD_1RE0LF_0LG0LD_0RH0RA_0LC0LC_1RI0LE_1RH1RA_1RG1LJ_1LA0LK_0RL0RK_1RZ1RJ
+Spool14 normal (Spool/Tables.v, start A) 1LB1RC_1LD1LB_1LE1RF_1RG1LH_0LI0LE_1RZ1LI_1LG1LE_1RJ0LK_1RL0LJ_0RM1LN_0LH0LH_1RI1RA_1RM1RD_1RM1LN
+Spool14 work (Spool/Tables.v, start K) 1RA1RB_1RE1LC_1RH0LD_0LC0LC_1LE1LF_0LG0LF_1RJ0LH_0RA1LI_1RA1LI_1RG1RK_1LM1RL_1LF1RN_1LB1LM_1RZ1LG
+Coil14 normal (Coil/Tables.v, start A) 1LB0RC_1RD0LE_1RZ0RB_1LD1LF_0LG1LE_0LH0LF_1RI1RA_0LG0LJ_1RG1LH_1RK1LJ_1RK1RL_1RD1LM_1RN0LN_0RK0LM
+Coil14 work (Coil/Tables.v, start K) 1RA1RB_1RE1LC_1RD0LD_0RA0LC_1LE1LF_0LG0LF_0LI0LH_1RA1LH_1RJ1RK_1RI1LG_1LL0RN_1RE0LM_0LI1LM_1RZ0RL
+Weave14 normal (Weave/Tables.v, start A) 1LB0LC_0LD0LB_1RE1LD_0LE0LF_1RC0RG_1RH1LF_1RA1LI_1RH1RJ_0LK1LK_1RL1LM_1RZ1LG_1LL1LB_1RN0LN_0RH0LM
+Weave14 work (Weave/Tables.v, start L) 1RA1RB_1RE1LC_1RD0LD_0RA0LC_1LE1LF_0LG0LF_0LI0LH_1RA1LH_1RJ0RK_1RI1LG_1RL1LM_1LF0LJ_0LN1LN_1RZ1LK
+Braid13 normal (Braid/Tables.v, start A) 1LB1RZ_1LC0LB_1RD1LE_1LD1LF_1RG0LH_0LI0LF_0RJ0RC_0LE0LE_1RK0LG_1RJ1RC_1RI0RL_1RM0LA_1RF1RL
+Braid13 work (Braid/Tables.v, start K) 1RB1LC_1LB1LD_1RE0LF_0LG0LD_0RH0RA_0LC0LC_1RI0LE_1RH1RA_1RG0RJ_1RM0LK_1LL1RZ_1LA0LL_1RD1RJ
+Cord13 normal (Cord/Tables.v, start A) 1LB1LC_1RA0LC_0LD0LB_1RE0LF_1RD1RG_0RH0RI_0RJ0RK_1RH1RI_1RK1LL_1RA1RZ_1LA1LB_1RF0LM_0LL0LL
+Cord13 work (Cord/Tables.v, start D) 1RB1LC_1LD1LE_1RF0LG_1LE1LH_1RD0LH_0RI0RA_0LC0LC_0LJ0LE_1RI1RA_1RK0LF_1RJ1RL_0RM0RB_1RD1RZ
+Shuttle14-K (Jump/Tables.v, start A) 1LB1RC_1LD1LB_0LE1LD_1RF0LG_1RZ1RA_1RD1RE_0RH1LI_1RH1RJ_1RH1LI_1RK1LL_1LK1LM_1RG0LN_0LD0LM_0LL0LL
+Shuttle14-K-work (Jump/Tables.v, start L) 1RA1RB_1RE1LC_1RH0LD_0LC0LC_1LE1LF_0LG0LF_1RJ0LH_0RA1LI_1RA1LI_1RG1RK_1RZ1RL_1LM1RN_1LG1LM_0LK1LG
+Shuttle14 normal (Shuttle/Tables.v, start A) 1LB1LA_1RC0LD_1RB1RE_0RF1LG_1LA1RH_1RF1RI_1RF1LG_1LA1RJ_1RK1LL_1RZ1LB_1LK1LM_1RD0LN_0LB0LM_0LL0LL
+Shuttle14 work (Shuttle/Tables.v, start M) 1RA1RB_1RE1LC_1RH0LD_0LC0LC_1LE1LF_0LG0LF_1RJ0LH_0RA1LI_1RA1LI_1RG1RK_1LM1RL_1LM1RN_1LG1LM_1RZ1LG
+Loom13 normal (L13/Tables.v, start A) 1LB1LA_1RC0LD_1RB1RE_0RF1LG_1LA1RH_1RF1RI_1RF1LG_1RZ0LD_1RJ1LK_1LJ1LL_1RD0LM_0LB0LL_0LK0LK
+Loom13 work (L13/Tables.v, start M) 1RA1RB_1RE1LC_1RH0LD_0LC0LC_1LE1LF_0LG0LF_1RJ0LH_0RA1LI_1RA1LI_1RG1RK_1LM1RL_1RZ0LH_1LG1LM
+Loom14 normal (L14/Tables.v, start A) 1RB1LC_1LB1LD_1RE0LF_0LG0LG_0RH1LI_0LC0LC_0LJ0LG_1RH1RA_1RH1LI_1RK0LE_1RJ1RL_1RZ1RM_0LN0LE_1LK1LN
+Loom14 work (L14/Tables.v, start B) 1RA1RB_1RE1LC_1RH0LD_0LC0LC_1LE1LN_0LG0LF_1RJ0LH_0RA1LI_1RA1LI_1RG1RK_1RZ1RL_0LM0LH_1LJ1LM_0LF0LF
+Flare-13 (W13/Tables.v, start A) 1RB1RC_1LD0LB_1RD1RE_1RA1LA_0RF0RE_1LG0RH_1LG1LI_0LJ0LK_1RZ1RF_1LJ1LK_1LC1RL_1LH0RM_0RL0RL
+Flare-13-work (W13/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1RL_1RJ1RK_1LZ1LE_1LM1LB_1RI0RM
+Flare-14 (W14/Tables.v, start A) 1RB0RC_1LA1RA_0RD1RE_1LF1RG_1LE0LB_1RF1RH_1LI0RJ_0RK0RH_0LL0LD_0RG0RG_1LM0RI_1LL1LD_1LM1LN_1RZ1RK
+Flare-14-work (W14/Tables.v, start I) 1RB1LD_1LB1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL0LM_1RJ1RK_1LZ1LE_1RI1LI_0LA1LN_1RN0RL
+Flare-B1 (Jet/Tables.v, start A) 1RB1LC_1LA1RA_1LB1LD_0LE0LD_1RF0LH_1RF1RG_1RZ1LE_0RJ0RI_1RC1LK_1RJ1RI_1RH0LL_0LK0LK
+Flare-B1-work (Jet/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1RL_1RJ1RK_1RZ1LE_1RI1LB
+Flare (Flare/Tables.v, start A) 1RB1LC_1LA1LD_1LB1LD_0LE0LD_1RF0LH_1RF1RG_1RZ1LE_0RJ0RI_1RC1LK_1RJ1RI_1RH0LL_0LK0LK
+Flare-work (Flare/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1LC_1RJ1RK_1RZ1LE_1RI1LB
+stack13 (Beyond/Tables.v) 0RB0RH_1RC0LJ_1LD1RA_1RZ0LE_0LF1LD_0LG1LE_1RH0LK_1RI1RH_1RB1RL_1LK1LB_1LG1LK_0LM1LG_0RC1LM
+delay14 (Beyond/Tables.v) 0RB1RZ_1LC0RG_1LD0LD_0LE0LK_1LF1LE_1RG1RI_1RH1RG_1RL1RI_0LJ1LM_0RK1LJ_0LD1RB_1RM0LN_1RA0LE_1RD1LL
+Cord.Results without profiling records
+braid
+     : previous1 /\
+       previous2 /\
+       achieves Braid.Tables.standard Paths.duration Paths.points /\
+       Spool.Tables.duration < Paths.points /\
+       Paths.points + 31 <= Paths.duration /\
+       4 * Nat.iter 3 wiki_once (omega 6) + 12 <= Paths.points /\
+       (forall k : nat,
+        k <= Nat.iter 2 wiki_once 7 ->
+        4 * Nat.iter k Scale.twice Spool.Tables.duration + 12 <= Paths.points) /\
+       (forall (n : nat) (d : conf),
+        runs Braid.Tables.standard n (blank A) d ->
+        state d = Z -> n = Paths.duration)
+coil
+     : Coil.Results.previous /\
+       Compare.achieves Coil.Tables.standard Coil.Tables.duration
+         Coil.Tables.points /\
+       Spool.Tables.duration < Coil.Tables.points /\
+       Coil.Tables.points + 76 <= Coil.Tables.duration /\
+       8 * wiki_once (wiki_once (wiki_once (omega 6))) + 14 <=
+       Coil.Tables.points /\
+       4 *
+       Nat.iter (wiki_once (wiki_once (omega 6))) Scale.twice
+         Spool.Tables.duration + 14 <= Coil.Tables.points /\
+       (forall x : nat,
+        4 * x <= Tables.seed ->
+        8 * wiki_once (wiki_once (wiki_once x)) + 14 <= Coil.Tables.points /\
+        4 *
+        Nat.iter (wiki_once (wiki_once x)) Scale.twice Spool.Tables.duration +
+        14 <= Coil.Tables.points) /\
+       Coil.Tables.duration <= 2 ^ (Coil.Tables.final + 11)
+cord
+     : previous /\
+       achieves standard duration points /\
+       Paths.duration < Coil.Tables.points /\
+       Coil.Tables.duration < points /\
+       points + 29 <= duration /\
+       4 * duration + 8 <= Tables.points /\
+       4 * Nat.iter 4 wiki_once (omega 6) + 10 <= points /\
+       (forall k : nat,
+        k <= Nat.iter 3 wiki_once 7 ->
+        4 * Nat.iter k Scale.twice Coil.Tables.duration + 10 <= points) /\
+       (forall (n : nat) (d : conf),
+        runs standard n (blank A) d -> state d = Z -> n = duration)
+Closed under the global context

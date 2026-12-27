@@ -1,0 +1,53 @@
+champions
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+manifest 7c9ce2960ed7e2fe4ac6a474feda53de48cb22c6665199c2746c821e14e60c14 53 sources
+kernel log SHA256 b1c2a5543c1703c353a6caa8f5492361f0cfed7a71fc10e2c2139cf63340c545
+The displayed elapsed times are from the final invocation, which may reuse earlier modules.
+assumptions 130
+coqchk exit 0 seconds 22.11
+PASS 53 sources 130 closed checks ['Wiki.Leaders'] seconds 22.25
+
+Kernel excerpt
+  checking cst:Wiki.Leaders.champions
+Modules were successfully checked
+
+C4-D 1LE1LB_1RC0LA_1LA1RJ_1RB1RH_1LF1LE_1RG0LE_1RD1RG_0LI1LF_0RC1LI_1RK0RG_1RZ0LB
+Ember-G 1LB1LE_0LC1LE_1RC1RD_1RA1LJ_0LF0LE_1RG0LI_1RH1RZ_1RF1RC_0RC0RD_1RI0LK_0LJ0LJ
+Ember-J 1LB1LG_1LC1LG_1RD1RZ_1RH1RE_1RE1RF_1RA1LJ_0LH0LG_1RC0LI_0RE0RF_1RI0LK_0LJ0LJ
+Surge-R 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0RK0LE_1RK0RL_1RZ1LE
+Surge-L 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0LK0LE_1RK0RL_1RZ1LE
+reference12 1RG0LH_1RI1RC_0LD1LA_0RE1LD_1RZ1RF_0LL0RG_1RB1RG_1LA1LH_1RK0LJ_1RL1LI_0LL0RD_0LH1LK
+stack13 0RB0RH_1RC0LJ_1LD1RA_1RZ0LE_0LF1LD_0LG1LE_1RH0LK_1RI1RH_1RB1RL_1LK1LB_1LG1LK_0LM1LG_0RC1LM
+delay14 0RB1RZ_1LC0RG_1LD0LD_0LE0LK_1LF1LE_1RG1RI_1RH1RG_1RL1RI_0LJ1LM_0RK1LJ_0LD1RB_1RM0LN_1RA0LE_1RD1LL
+Wiki.Leaders without profiling records
+eleven_wiki
+     : exists t s : nat,
+         Results.achieves Tables.listed t s /\
+         Results.achieves Tables.emberG Gates.total_time Lower.payout /\
+         Results.achieves Tables.emberJ Gates.total_time Lower.payout /\
+         s <= t /\
+         t < Lower.payout /\
+         4 * next (64 + 4 * t) + 8 <= Lower.payout /\
+         4 * next (two (two (next (omega 5)))) + 8 <= Lower.payout <
+         Gates.total_time
+twelve_wiki
+     : exists t u v s x y : nat,
+         achieves reference t s /\
+         achieves stack13 u x /\
+         achieves delay14 v y /\
+         achieves surgeRN (total 0) (result 0) /\
+         achieves surgeN (total 1) (result 1) /\
+         s <= t /\
+         x <= u /\
+         y <= v /\
+         64 + 4 * all_max t u v < result 0 /\
+         plus (target - 1) (64 + 4 * all_max t u v) < result 0 /\
+         twice target < result 0 /\
+         4 * twice (next (omega 7)) < result 1 /\
+         result 0 < result 1 /\
+         result 0 < total 0 /\ result 1 < total 1 /\ total 0 < total 1
+champions
+     : XI /\ XII
+Closed under the global context
+Closed under the global context

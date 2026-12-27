@@ -16,12 +16,17 @@
 | $BB(17)>f_{\omega^{\omega^{13}}}(10^{10})$ | [Column17](bb13-20/records/column17.txt) | [三列机](bb13-20/records/columns.zh-CN.md) |
 | $BB(16)>f_{\omega^{\omega^9}\cdot 2}^{2}(10^{16})$ | [Boreal16](bb13-20/fir/boreal16.txt) | [三列机的长初始串](bb13-20/fir/bounds.zh-CN.md) |
 | $BB(15)>f_{\omega^{\omega^2}}(10^{12})$ | [Dawn15](bb13-20/worm/dawn15.txt) | [三列虫游戏](bb13-20/worm/dawn_bounds.zh-CN.md) |
-| $BB(14)>f_{\omega+4}(8)$ | [Delay14](bb13-20/records/delay14.txt) | [每次匹配多走两步](bb13-20/records/nine14.zh-CN.md) |
-| $BB(13)>f_{\omega+3}(21)$ | [Stack13](bb13-20/records/stack13.txt) | [19 轮增至 21 轮](bb13-20/records/stack13.zh-CN.md) |
+| $BB(14)>f_{\omega\cdot3}(100)$ | [Chime14](bb7-14/machines/Chime14.txt) | [两段递归](bb7-14/README.zh-CN.md) |
+| $BB(13)>f_{\omega\cdot2+2}(4)$ | [Cord13](bb7-14/machines/Cord13.txt) | [四批调用](bb7-14/README.zh-CN.md) |
+| $BB(12)>f_{\omega\cdot2+1}(6)$ | [Thread12](bb7-14/machines/Thread12.txt) | [六次重启](bb7-14/README.zh-CN.md) |
+| $BB(11)>f_{\omega+2}^{2}(f_{\omega+1}(f_\omega(5)))$ | [Ember-G](bb7-14/machines/Ember-G.txt) · [Ember-J](bb7-14/machines/Ember-J.txt) | [三相扫描](bb7-14/README.zh-CN.md) |
+| $BB(10)>f_{\omega+1}^{8}(362)$ | [X-0RD](bb7-14/machines/X-0RD.txt) | [递归分支](bb7-14/README.zh-CN.md) |
 | 在 I3 下，$BB(25)>q(6,3)$ | [25 态表](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/transitions.txt) | [Laver 表第 6 行](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row6-25x2/proof.zh-CN.md) |
 | 在 I3 下，$BB(26)>q(17,5)$ | [26 态表](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Laver 表第 17 行](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.zh-CN.md) |
 
 $BB(208)$ 的下界不依赖大基数公理。这里 $Z_\omega$ 是各有限阶算术的并，$\mathrm{PTO}$ 表示证明论序数。后继层取 $F_{\alpha+1}(n)=F_\alpha^{[n]}(n)$。Lean 验证了空带运行、255 次迭代与 $Z_\omega$ 可证良序的嵌入。序型上界见[纸面证明](bb208/hierarchy.zh-CN.md)。[主定理](bb208/lean/BB208.lean) · [有限核验](bb208/verify.py)
+
+新一轮[七至十四态比较](bb7-14/README.zh-CN.md)给出十至十四态的新机表和 Coq 复核方法。表中使用较短的下界。原有的 Stack13 和 Delay14 保留在以下历史记录中。
 
 [13 至 20 态的逐机比较](bb13-20/README.zh-CN.md)给出八张二色机表、证明和[有限核验](bb13-20/verify.py)。它们从空白带出发的步数逐档超过 [Champions](https://wiki.bbchallenge.org/wiki/Champions#2-Symbol_TMs) 第 13076 版的[对应机表](bb13-20/records/wiki.txt)。14 态的末带保持不变。这八行的小写 $f$ 用 [Wiki](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) 的 $n$ 次迭代约定。$\omega\uparrow\uparrow k$ 表示 $k$ 个 $\omega$ 的右结合幂塔。详见[换算与时间区间](bb13-20/intervals.zh-CN.md)。[12 态](bb13-20/records/eight12.zh-CN.md)只复核原机。
 

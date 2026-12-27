@@ -1,0 +1,55 @@
+thread
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 4.14.2
+manifest efea80b496dba94114669f7aff2c6ba387d9dbcc717944fb1276c490c2957ecf 81 sources
+kernel log SHA256 44815898b9cd4e67c755aadd954c2d9ac9360f5e2c98e1c81ca7efc60ce4c929
+The displayed elapsed times are from the final invocation, which may reuse earlier modules.
+assumptions 192
+coqchk exit 0 seconds 27.31
+PASS 81 sources 192 closed checks ['Thread.Results'] seconds 34.58
+
+Kernel excerpt
+  checking cst:Thread.Results.thread
+Modules were successfully checked
+
+reference (Twelve/Old.v) 1RG0LH_1RI1RC_0LD1LA_0RE1LD_1RZ1RF_0LL0RG_1RB1RG_1LA1LH_1RK0LJ_1RL1LI_0LL0RD_0LH1LK
+Surge-R (Higher/Surge.v) 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0RK0LE_1RK0RL_1RZ1LE
+Surge-L (Higher/Surge.v) 1RB1LI_1LC1LH_0RF1LD_1RE0LI_0LJ0LF_1RG1LF_1RF1RA_1RF0LH_1RC0LD_0LK0LE_1RK0RL_1RZ1LE
+Helix12 normal (Helix/Tables.v, start A) 1LB0LC_1RD1LE_0RF0RC_1LD1LG_1RH0LI_1RZ1RA_0LJ0LG_0RK0RB_0LE0LE_1RL0LH_1RK1RB_1RJ1LA
+Helix12 work (Helix/Tables.v, start J) 1RB1LC_1LB1LD_1RE0LF_0LG0LD_0RH0RA_0LC0LC_1RI0LE_1RH1RA_1RG1LJ_1LA0LK_0RL0RK_1RZ1RJ
+Thread12 normal (Thread/Tables.v, start A) 1LB1LC_1LD1LE_1LF0LE_0LG0LG_0LF0LD_1RH0LI_1RI0LC_1RF1RJ_0RK0RL_1LF1RZ_1RK1RL_1RA1LG
+Thread12 work (Thread/Tables.v, start B) 1RB1LC_1LD1LE_1RF0LE_1LJ1LG_1LI0LG_0RH0RA_0LI0LJ_1RH1RA_1RK0LF_0LC0LC_1RI1RL_1LI1RZ
+Flare-13 (W13/Tables.v, start A) 1RB1RC_1LD0LB_1RD1RE_1RA1LA_0RF0RE_1LG0RH_1LG1LI_0LJ0LK_1RZ1RF_1LJ1LK_1LC1RL_1LH0RM_0RL0RL
+Flare-13-work (W13/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1RL_1RJ1RK_1LZ1LE_1LM1LB_1RI0RM
+Flare-14 (W14/Tables.v, start A) 1RB0RC_1LA1RA_0RD1RE_1LF1RG_1LE0LB_1RF1RH_1LI0RJ_0RK0RH_0LL0LD_0RG0RG_1LM0RI_1LL1LD_1LM1LN_1RZ1RK
+Flare-14-work (W14/Tables.v, start I) 1RB1LD_1LB1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL0LM_1RJ1RK_1LZ1LE_1RI1LI_0LA1LN_1RN0RL
+Flare-B1 (Jet/Tables.v, start A) 1RB1LC_1LA1RA_1LB1LD_0LE0LD_1RF0LH_1RF1RG_1RZ1LE_0RJ0RI_1RC1LK_1RJ1RI_1RH0LL_0LK0LK
+Flare-B1-work (Jet/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1RL_1RJ1RK_1RZ1LE_1RI1LB
+Flare (Flare/Tables.v, start A) 1RB1LC_1LA1LD_1LB1LD_0LE0LD_1RF0LH_1RF1RG_1RZ1LE_0RJ0RI_1RC1LK_1RJ1RI_1RH0LL_0LK0LK
+Flare-work (Flare/Tables.v, start L) 1RB1LD_1LI1LC_0LE0LC_1RF0LH_1RJ0LF_0RG0RA_1RG1RA_0LD0LD_1LL1LC_1RJ1RK_1RZ1LE_1RI1LB
+stack13 (Beyond/Tables.v) 0RB0RH_1RC0LJ_1LD1RA_1RZ0LE_0LF1LD_0LG1LE_1RH0LK_1RI1RH_1RB1RL_1LK1LB_1LG1LK_0LM1LG_0RC1LM
+delay14 (Beyond/Tables.v) 0RB1RZ_1LC0RG_1LD0LD_0LE0LK_1LF1LE_1RG1RI_1RH1RG_1RL1RI_0LJ1LM_0RK1LJ_0LD1RB_1RM0LN_1RA0LE_1RD1LL
+Thread.Results without profiling records
+helix
+     : Helix.Results.previous /\
+       achieves Helix.Tables.standard Helix.Boot.duration Helix.Boot.points /\
+       Pair.duration < Helix.Boot.points /\
+       Helix.Boot.points + 144 <= Helix.Boot.duration /\
+       Helix.Boot.duration < W13.Rounds.credit /\
+       4 * Nat.iter 2 Scale.twice Pair.duration + 11 <= Helix.Boot.points /\
+       4 * Nat.iter 4 Scale.twice (2 * Jwiki + 1) + 11 <= Helix.Boot.points /\
+       (forall (n : nat) (d : conf),
+        runs Helix.Tables.standard n (blank A) d ->
+        state d = Z -> n = Helix.Boot.duration)
+thread
+     : previous /\
+       achieves standard duration points /\
+       W13.Rounds.duration < points /\
+       points + 134 <= duration /\
+       duration < Rounds.credit /\
+       4 * Scale.twice Helix.Boot.duration + 9 <= points /\
+       4 * plus (level 5 - 2) (64 + 4 * W13.Rounds.duration) + 9 <= points /\
+       4 * Nat.iter 6 Scale.twice (2 * Jwiki + 1) + 9 <= points /\
+       (forall (n : nat) (d : conf),
+        runs standard n (blank A) d -> state d = Z -> n = duration)
+Closed under the global context

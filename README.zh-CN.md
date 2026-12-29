@@ -3,6 +3,7 @@
 | 下界 | 转移表 | 构造与证明 |
 | --- | --- | --- |
 | $BB(208)>F_{\mathrm{PTO}(Z_\omega)+1}(255)$ | [208 态表](bb208/machine.tm) | [构造](bb208/README.zh-CN.md) · [Lean 证明](bb208/lean/README.zh-CN.md) |
+| 在 I0 下，$BB(168)>G_9(N)$ | [168 态表](bb168/machine.tm) | [分支 Laver Table Yarn](bb168/README.zh-CN.md) · [有限核验](bb168/verify.py) |
 | $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ | [65 态表](bb64-65/BMS-65-x7.tm) | [BMS 图灵机与证明](bb64-65/README.zh-CN.md) · [按状态数列出的下界](bb68/README.zh-CN.md) |
 | $BB(64)>F_{\lim(\mathrm{BMS})}(6)$ | [64 态表](bb64-65/BMS-64-x6.tm) | [BMS 图灵机与证明](bb64-65/README.zh-CN.md) · [按状态数列出的下界](bb68/README.zh-CN.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43 态表](bb43/transitions.txt) | [BO 图灵机](bb43/README.zh-CN.md) |
@@ -22,6 +23,8 @@
 | 在 I3 下，$BB(26)>q(17,5)$ | [26 态表](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Laver 表第 17 行](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.zh-CN.md) |
 
 $BB(208)$ 的下界不依赖大基数公理。这里 $Z_\omega$ 是各有限阶算术的并，$\mathrm{PTO}$ 表示证明论序数。后继层取 $F_{\alpha+1}(n)=F_\alpha^{[n]}(n)$。Lean 验证了空带运行、255 次迭代与 $Z_\omega$ 可证良序的嵌入。序型上界见[纸面证明](bb208/hierarchy.zh-CN.md)。[主定理](bb208/lean/BB208.lean) · [有限核验](bb208/verify.py)
+
+[168 态机](bb168/README.zh-CN.md)采用 [BLTY](https://github.com/hzyhhzy/laver-table-results/blob/main/blty/README.zh-CN.md)。令 $G_0(x)=\mathrm{BLTY}_3(x)-2$，$G_{i+1}(x)=G_i^{[x]}(x)$，$N=\lfloor(\mathrm{BLTY}_5(1)-2)/2\rfloor$。I0 足以证明这个下界。在 PA 上，基础函数 $G_0$ 的全性蕴含 $\mathrm{ZFC}+I1$ 的一致 $\Sigma^0_1$ 反射原理。
 
 [13 至 20 态的逐机比较](bb13-20/README.zh-CN.md)给出八张二色机表、证明和[有限核验](bb13-20/verify.py)。它们从空白带出发的步数逐档超过 [Champions](https://wiki.bbchallenge.org/wiki/Champions#2-Symbol_TMs) 第 13076 版的[对应机表](bb13-20/records/wiki.txt)。14 态的末带保持不变。这八行的小写 $f$ 用 [Wiki](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) 的 $n$ 次迭代约定。$\omega\uparrow\uparrow k$ 表示 $k$ 个 $\omega$ 的右结合幂塔。详见[换算与时间区间](bb13-20/intervals.zh-CN.md)。[12 态](bb13-20/records/eight12.zh-CN.md)只复核原机。
 

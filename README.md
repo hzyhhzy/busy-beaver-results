@@ -3,6 +3,7 @@
 | Lower bound | Transition table | Construction and proof |
 | --- | --- | --- |
 | $BB(208)>F_{\mathrm{PTO}(Z_\omega)+1}(255)$ | [208-state table](bb208/machine.tm) | [Construction](bb208/README.md) · [Lean proof](bb208/lean/README.md) |
+| Under I0, $BB(168)>G_9(N)$ | [168-state table](bb168/machine.tm) | [Branching Laver Table Yarn](bb168/README.md) · [Finite checks](bb168/verify.py) |
 | $BB(65)>F_{\lim(\mathrm{BMS})}(7)$ | [65-state table](bb64-65/BMS-65-x7.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
 | $BB(64)>F_{\lim(\mathrm{BMS})}(6)$ | [64-state table](bb64-65/BMS-64-x6.tm) | [BMS machine and proof](bb64-65/README.md) · [Bounds by state count](bb68/README.md) |
 | $BB(43)>F_{\mathrm{BO}}(8)$ | [43-state table](bb43/transitions.txt) | [BO machine](bb43/README.md) |
@@ -22,6 +23,8 @@
 | Under I3, $BB(26)>q(17,5)$ | [26-state table](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/transitions.txt) | [Row 17 of the Laver tables](https://github.com/hzyhhzy/laver-table-atlas/blob/788199b7fa10a0eb4187da18b473613eb6fa42fe/busy-beaver/row17-26x2/proof.md) |
 
 The $BB(208)$ bound uses no large cardinal axiom. $Z_\omega$ is the union of arithmetic at all finite orders, and $\mathrm{PTO}$ denotes the proof-theoretic ordinal. At successors use $F_{\alpha+1}(n)=F_\alpha^{[n]}(n)$. Lean verifies the blank-tape computation, the 255 iterations and the embedding of $Z_\omega$-provable well-orders. [The paper](bb208/hierarchy.md) supplies the ordinal upper bound. [Main theorems](bb208/lean/BB208.lean) · [Finite checks](bb208/verify.py)
+
+The [168-state machine](bb168/README.md) uses [BLTY](https://github.com/hzyhhzy/laver-table-results/tree/main/blty). Put $G_0(x)=\mathrm{BLTY}_3(x)-2$, $G_{i+1}(x)=G_i^{[x]}(x)$ and $N=\lfloor(\mathrm{BLTY}_5(1)-2)/2\rfloor$. I0 suffices for the bound. Over PA, totality of the base function $G_0$ implies uniform $\Sigma^0_1$ reflection for $\mathrm{ZFC}+I1$.
 
 The [13–20 state comparisons](bb13-20/README.md) give eight binary machines, proofs and [finite checks](bb13-20/verify.py). Each runs longer on the blank tape than the [corresponding machine](bb13-20/records/wiki.txt) in [Champions](https://wiki.bbchallenge.org/wiki/Champions#2-Symbol_TMs) revision 13076. The 14-state improvement preserves the final tape. These eight rows use the [Wiki](https://wiki.bbchallenge.org/wiki/Fast-Growing_Hierarchy) convention of $n$ iterations for $f$. $\omega\uparrow\uparrow k$ is a right-associated tower of $k$ copies of $\omega$. See [conversion and runtime intervals](bb13-20/intervals.zh-CN.md). The [12-state note](bb13-20/records/eight12.zh-CN.md) analyzes the reference only.
 

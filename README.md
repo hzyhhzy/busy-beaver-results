@@ -34,6 +34,10 @@ $$
  \alpha=\omega^{\omega^{\omega^2+1}+1},\qquad \beta=\omega^{\omega^{\omega+2}+1},\qquad \gamma=\omega^{\omega^2+1}.
 $$
 
+## Binary candidates with 107, 108 and 112 states
+
+[KScan (107)](bb107-108-112/kscan107/machine.tm), [Spool (108)](bb107-108-112/spool108/machine.tm) and [Sentinel (112)](bb107-108-112/sentinel112/machine.tm) explore how the choice of row and the cell copied after each scan affect a single blank-tape run. The [candidate archive](bb107-108-112/README.md) includes the tables, Python checks and partial arguments toward a comparison with programs whose halting has a short proof in ZFC + I1. That comparison remains open.
+
 ## Laver-table bounds with 3–10 symbols
 
 Under I3, the smallest blank-tape programs in this collection exceeding the index of $J_{13}(\gamma_{16})$ use **9, 7, 5, 5, 4, 4, 3, 3 states** for 3 through 10 symbols. Requiring a proved endpoint at least $q(5)$ gives **11, 8, 6, 5, 4, 4, 4, 3 states**. The relative strength of the two 7-state, 4-symbol programs remains open.
